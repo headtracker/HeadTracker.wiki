@@ -6,12 +6,12 @@
   * If your headset has a powered USB port using a Micro-Micro Usb cable between the two is the easiest.
 * A [push button](https://www.amazon.com/s?k=momentary+mini+switch&crid=2R6KXTK8A1LQD&sprefix=momentary+mini%2Caps%2C212&ref=nb_sb_ss_ts-a-p_1_14) switch if you want a physical way to reset zero. With the BLE Sense board you can reset by waving over the top of the board and this isn't required.
 * A way of getting the data into your transmitter
-  * PPM/Trainer output cable - You will need a [3.5mm Mono Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) for most transmitters which one side will be soldered to two pins of the NanoBLE. Check the manual of your transmitter for the right connector.
+  * PPM/Trainer output cable - You will need a [3.5mm Mono Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) OR [make one](https://www.digikey.ca/en/products/detail/schurter-inc/4832-1220/2646629) for most transmitters which one side will be soldered to two pins of the NanoBLE. Check the manual of your transmitter for the right connector.
   * FRSky Para Trainer - No additional items required
   * Using another Arduino Nano 33 BLE as a PPM wireless link. (**Not yet complete**)
 
 ## Assembly
-1. Connect your method of powering the board. If your not powering via the USB port be sure to not power the boards +Vin pin from anything more than 20V.
+1. Connect your method of powering the board. If your not powering via battery +Vin pin use a battery between 5-20Volts
 1. If your using a physical trainer cable (3.5mm mono audio) Connect the tip pin to D10 and the base to a Gnd pin. (You can actually use any D pin on the BLE, D10 is just the default)
 1. If you want to use a physical switch solder on side of the button to D2 and the other to GND. (You can actually use any D# pin, D2 is just the default)
 
