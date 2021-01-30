@@ -44,7 +44,7 @@ Click the calibrate button after your connected. This will start the wizard come
 
 If your curious what calibration data was recorded you can see it in the Diagnostics Window
 
-### NOTE: THE NanoBLE doesn't have a EEPROM on board so if you re-flash the program you will loose this calibration data. After you have your tracker setup please remember to save the config file to your computer and click the Save to NVM. You can then just connect and open your saved file and skip this step.
+**NOTE:** THE NanoBLE doesn't have a EEPROM on board so if you re-flash the program you will loose this calibration data. After you have your tracker setup please remember to save the config file to your computer and click the Save to NVM. You can then just connect and open your saved file and skip this step.
 
 ## Usage
 * After your calibrated you should see the tracker responding to your motion input. 
@@ -53,7 +53,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Press Reset Center to simulate a button press
 * Center on Wave check box will reset the orientation to zero if you wave Left/Right, Up/Down over the gesture sensor
 * PPM Output Pin allows you to pick which pin you have your transmitter connected to
-* PPM Input Pin if your a ppm source and overriding a few channels and outputting ppm again set the pin here. (**NOTE NOT FUNCTINAL, Need to work on this**)
+* PPM Input Pin if your using a ppm source and overriding channels and outputting ppm again set the input pin here. (**NOTE NOT FUNCTINAL, Need to work on this**)
 * Bluetooth Mode - If you have a FRSky Para Transmitter you can wirelessly send the trainer data.
   * Choose the Para Mode which will enable Bluetooth.
   * On the FRSky Transmitter Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. You want to connect to this board. The current address is shown below the Bluetooth mode drop down.
