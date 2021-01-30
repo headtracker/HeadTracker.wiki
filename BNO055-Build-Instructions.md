@@ -46,16 +46,10 @@ If you get,
 If still nothing make sure you have the proper voltage going to the board.
 
 ## Calibration
-Once your connected follow click Calibrate. This will guide you through a calibration procedure. Although this procedure isn't really required it does reduce the time at startup for the sensor to find magnetic north.
+Once your connected follow click Calibrate. This will guide you through a calibration procedure. Although this procedure isn't really required it does reduce the time at start-up for the sensor to find magnetic north.
 
 ## Alternate orientations
-You can mount the board in many orientations 48 to be exact. I don't have an easy way to find the correct settings at the moment. You will have to cycle through the Axis Sign and Remapping choices. Be sure to have "Show Raw Data" on when trying to find the correct one. This will remove any offsets from pressing the zero button. Hold your headset in a level orientation. Cycle through the choices until the tilt and roll on the graph are near zero. Ignore the pan until you have both tilt and roll at or near zero. Then check pan, remeber you will have to always manually zero this one.
+You can mount the board in many orientations 48 to be exact. I don't have an easy way to find the correct settings at the moment. You will have to cycle through the Axis Sign and Remapping choices. Be sure to have "Show Raw Data" on when trying to find the correct one. This will remove any offsets from pressing the zero button. Hold your headset in a level orientation. Cycle through the choices until the tilt and roll on the graph are near zero. Ignore the pan until you have both tilt and roll at or near zero. Then check pan, remember you will have to always manually zero this one.
 
-## Note
-The GUI is not compatible with non-BNO055 firmware's i've made quite a few changes and it currently won't work properly. I just recently made it so you can easily pick a firmware now so the next step is making this work with various boards and IC's.
 
 ![alt text](https://github.com/dlktdr/HeadTracker/raw/master/gui/src/ScreenShot.png)
-
-## To Do
-
-I've added board orientation choices. Needs work tho, haven't added too many choices. I also have to figure out a better way to do this tho. Everyone isn't going to buy the same board or solder it on in the same orientation.
