@@ -7,32 +7,33 @@
 5) 3.5mm mono stereo cable
 6) Small Push Button Switch, for resetting zero
 
-![alt text](https://github.com/dlktdr/HeadTracker/blob/master/Doc/BNO055.jpg?raw=true)
+![alt text](https://github.com/dlktdr/HeadTracker/blob/master/docs/BNO055.jpg?raw=true)
 
 ## Assembly
-1) With the Nano you will get some pin headers. Cut one of these so you have two pins. Solder it into A4(SDA)+A5(SCL), this is the I2C communication pins.
-2) Solder two wires one into 3v3 pin and the other in a gnd pin. Leave the other end loose, it's difficult to get at once the board is on.
-*** This is a 3.3v IC. Some boards have a voltage regulator on board so you can power them from 5V if desired. Hook up the nano to 5v in this case.
-3) The BNO055 has two pins PS0 and PS1. These pins need to be connected to ground to place the chip in I2C mode so the arduino will see it. On my ebay board you make a solder bridge from the S0 to - and from S1 to -. On other brands of boards you may need to connect wires from PS0+PS1 to a ground pin.
-4) Solder on the crystal to the back of the board and trim the wires excess wire, I mounted mine flat on the board and used some super glue to hold in place.
-5) Solder the board onto the two headers sticking up from the nano. Making sure SDA connects to A4 and SCL connects to A5
-6) Cut the two wires sticking up to the proper length and attach them to the 3.3 and gnd pins on the BNO055 board.
-7) Cut off one end of your mono 3.5mm cable and strip off the insulation at the end. The outer copper braid connects to a gnd pin. The Center wire connects to D9. This is the cable you will plug into your transmitter to transmit your head orientation
-8) Connect the push switch from D11 to GND. This will be used to reset zero when your head is level. I bent one of the pins on the switch and put it into GND, then used a wire to D11 on the other side. 
-![alt text](https://github.com/dlktdr/HeadTracker/blob/master/Doc/Hookup.png?raw=true)
+1. With the Nano you will get some pin headers. Cut one of these so you have two pins. Solder it into A4(SDA)+A5(SCL), this is the I2C communication pins.
+1. Solder two wires one into 3v3 pin and the other in a gnd pin. Leave the other end loose, it's difficult to get at once the board is on.
+*** This is a 3.3v IC. Some boards have a voltage regulator on board so you can power them from 5V if desired. Hook up the Nano to 5v in this case.
+1. The BNO055 has two pins PS0 and PS1. These pins need to be connected to ground to place the chip in I2C mode so the Arduino will see it. On my ebay board you make a solder bridge from the S0 to - and from S1 to -. On other brands of boards you may need to connect wires from PS0+PS1 to a ground pin.
+1. Solder on the crystal to the back of the board and trim the wires excess wire, I mounted mine flat on the board and used some super glue to hold in place.
+1. Solder the board onto the two headers sticking up from the nano. Making sure SDA connects to A4 and SCL connects to A5
+1. Cut the two wires sticking up to the proper length and attach them to the 3.3 and gnd pins on the BNO055 board.
+1. Cut off one end of your mono 3.5mm cable and strip off the insulation at the end. The outer copper braid connects to a gnd pin. The Center wire connects to D9. This is the cable you will plug into your transmitter to transmit your head orientation
+1. Connect the push switch from D11 to GND. This will be used to reset zero when your head is level. I bent one of the pins on the switch and put it into GND, then used a wire to D11 on the other side. 
+
+![alt text](https://github.com/dlktdr/HeadTracker/blob/master/docs/Hookup.png?raw=true)
 
 ## Programming
-1) Download the current release from https://github.com/dlktdr/HeadTracker and extract the zip file to a folder on your computer.
-2) Choose the correct Com Port from the list. Hit refresh icon to scan again if neeeded.
-3) Choose **Firmware->Upload Firmware** from the menu.
-4) Click to **Fetch Firmwares Online**, a list of current available firmwares is presented. Highlight the one you want and click **Upload Selected**.
-5) A window will open showing the status of the programming. It should show "avrdude.exe: 15662 bytes of flash verified" near the bottom if successful.
-6) Close the firmware and log windows
+1. Download the current release from https://github.com/dlktdr/HeadTracker and extract the zip file to a folder on your computer.
+1. Choose **Firmware->Upload Firmware** from the menu.
+1. Be sure the board is connected and choose the Com Port from the list of choices. Use the refresh button beside the com port list to update.
+1. A list of current available firmware files is presented. Highlight the one you want and click **Upload Selected**.
+1. It should show "avrdude.exe: xxxxx bytes of flash verified" near the bottom and programming successful.
+1. Close the firmware window
 
 ## Usage
 * Choose the correct Com Port from the list and click connect. After a second you should see **Settings Retrieved!** in the log.
 * If you only see "TX: $GSET" and nothing else hit the reset button on the Nano to see if there was an Error on Bootup.
-* Once Connected Click **Start** to show the realtime status.
+* Once Connected Click **Start** to show the tracker output status.
 * Right click on the range settings and choose default values for all three tilt, pan, roll if needed
 * Adjust these sliders so when you pan your head the servo's move where you want them to.
 * Adjust the gain settings to make the outputs more or less sensitive.
@@ -45,10 +46,7 @@ If you get,
 If still nothing make sure you have the proper voltage going to the board.
 
 ## Calibration
-Once your connected follow click Calibrate. This will guide you through a calibration procedure. Although this procedure isn't really required it does reduce the time at start-up for the sensor to find magnetic north.
+Once your connected follow click Calibrate. This will guide you through a calibration procedure. Although this procedure isn't required it does reduce the time at start-up for the sensor to find magnetic north.
 
 ## Alternate orientations
 You can mount the board in many orientations 48 to be exact. I don't have an easy way to find the correct settings at the moment. You will have to cycle through the Axis Sign and Remapping choices. Be sure to have "Show Raw Data" on when trying to find the correct one. This will remove any offsets from pressing the zero button. Hold your headset in a level orientation. Cycle through the choices until the tilt and roll on the graph are near zero. Ignore the pan until you have both tilt and roll at or near zero. Then check pan, remember you will have to always manually zero this one.
-
-
-![alt text](https://github.com/dlktdr/HeadTracker/raw/master/gui/src/ScreenShot.png)
