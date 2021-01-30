@@ -4,35 +4,6 @@ If your an RC enthusiast like myself with a FPV headset at some point you though
 
 You can sense the orientation of your FPV headset by using an IMU (Inertial Measurement Unit) which is a chip that can sense which way it's pointing relative to the earth. There are many such IC's available on the market today. This software only supports two at the moment. For new users I would recommend purchasing a Arduino Nano 33 BLE. The other one supported is the Arduino Nano with a BNO055 sensor.
 
-The Arduino Nano 33 BLE is an all in one solution, it has a processor and the sensor already to go.
-
-The Arduino Nano and BNO055 requires soldering the sensor to an Arduino Nano. This solution is less expensive and works equally well. I'm not recommending this at this time as the extra work to source and assemble extra components doesn't justify the minor extra cost and extra power of the BLE33 IMO.
-
-Once you have your board mounted to your headset you have to zero it out so your camera and the way your facing line up. There are two ways to do this. 
-1. With a physical switch soldered to two pins
-2. With an onboard sensor that can detect gestures
-  ** If you have an FRSky with PARA support this is the simplest way no soldering required
-
-* Choose your desired board. Click the Link For Build Instructions
-  * Arduino BLE 33 Sense https://store.arduino.cc/usa/nano-33-ble-sense
-  * Arduino BLE 33 https://store.arduino.cc/usa/nano-33-ble * **Recommended**
-  * Arduino Nano + BNO055
-
-
-
-1) With a switch 
- A switch requires you to solder a small push button to the board.
-2) Gesutre sensor
- The gesture sensor requires no soldering and you can just wave over the board to reset. ONLY the **Nano33BLE Sense** board has this sensor on board. I feel for the extra few dollars again it's worth it for simplicity.
-
-Once you have a sensor mounted to your headset you have to get that signal up to your RC craft. (Plane, Drone, Etc.)
- If you own a FRSky Remote with the PARA trainer functionality this is now extreamly easy as this NanoBLE33 code can directly communicate with the transmitter.
- If you have any other transmitter they almost all support trainer input with a cable. The cable contains a PPM signal which most remotes can receive. You will need a MONO 3.5mm cable. Two wires will need to be soldered to the Nano33BLE and plugged into your transmitter.
-
-!!IF YOUR READING THIS IT'S LATE AND I"LL FINISH LATER.!!
-
-OLD DOCS BELOW
-
 ## Whats needed to Build tracker with a Arduino Nano with a BNO055 sensor
 
 1) Arduino Nano - Amazon/Ebay/Many Places.
@@ -93,29 +64,3 @@ The GUI is not compatible with non-BNO055 firmware's i've made quite a few chang
 ## To Do
 
 I've added board orientation choices. Needs work tho, haven't added too many choices. I also have to figure out a better way to do this tho. Everyone isn't going to buy the same board or solder it on in the same orientation.
-
-# HeadTracker
-New Release of the Headtracker Gui and 
-
-
-
-## Whats needed
-1) Arduino Nano 33 BLE (or Sense) - Digikey/Newark many others..
-3) Soldering Iron
-5) 3.5mm mono audio cable. I got a right angle one
-6) Small Push Button Switch, for resetting zero. Note: If you buy BLE 33 Sense you can now wave over the gesture sensor to reset. No button required.
-
-## To Do
-- [x] Choose a fusion algorithm, went with Madgwick
-- [x] Add calibration to the GUI
-- [X] Save config to flash
-- [ ] HM10+Nano Wireless remote PPM Board
-- [X] FRsky trainer connection
-- [X] Find solution to PPM output gitter from interrupt timing issues
-- [ ] PPM Input Functionality and Testing
-- [X] Add ability to program from the firmware window, sample firmware in master
-- [X] Create binaries for gui
-- [X] Combine with master
-
-## Screenshot
-![alt text](https://github.com/dlktdr/HeadTracker/raw/Nano-33-BLE/gui/src/ScreenCapture1007.png)
