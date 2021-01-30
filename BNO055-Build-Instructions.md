@@ -1,9 +1,4 @@
-## RC HeadTracker Wiki
-
-If your an RC enthusiast like myself with a FPV headset at some point you thought wouldn't it be cool if I could turn my head and the camera would follow. That is the intention of this project. It is a continuation of the work started by Dennis Frie, Mark Mansur and others.
-
-You can sense the orientation of your FPV headset by using an IMU (Inertial Measurement Unit) which is a chip that can sense which way it's pointing relative to the earth. There are many such IC's available on the market today. This software only supports two at the moment. For new users I would recommend purchasing a Arduino Nano 33 BLE. The other one supported is the Arduino Nano with a BNO055 sensor.
-
+### BNO055 Build instructions
 ## Whats needed to Build tracker with a Arduino Nano with a BNO055 sensor
 
 1) Arduino Nano - Amazon/Ebay/Many Places.
