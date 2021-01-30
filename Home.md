@@ -35,7 +35,7 @@ A 3d printed one and three servo's is a great cheap way to get started.
 
 ## 3 - FPV Headset and Camera
 
-Once you have assembled the tracker you need to mount it to your headset. I used a bit of hot glue and stuck it to the top of mine. Most FPV headsets have a USB port on them. Using a [USB micro to USB micro cable](https://www.amazon.ca/CableCreation-Micro-Kindle-Android-Tablet/dp/B01M5GZ3N0/ref=sr_1_5?crid=FDU598PG0HPC&dchild=1&keywords=micro+to+micro+usb+cable&qid=1612026248&sprefix=micro+to+mic%2Caps%2C208&sr=8-5) you can power the tracker board this way. 
+Once you have assembled the tracker you need to mount it to your headset. I used a bit of hot glue and stuck it to the top of mine. Most FPV headsets have a USB port on them. Using a short [USB micro to USB micro(BLE)/mini(BNO) cable() ](https://www.amazon.ca/CableCreation-Micro-Kindle-Android-Tablet/dp/B01M5GZ3N0/ref=sr_1_5?crid=FDU598PG0HPC&dchild=1&keywords=micro+to+micro+usb+cable&qid=1612026248&sprefix=micro+to+mic%2Caps%2C208&sr=8-5) you can power the tracker board this way. 
 
 Once you have your board mounted to your headset you have to zero it out so your camera and the way your facing line up. There are two ways to do this. 
 1. With a physical switch soldered to two pins
