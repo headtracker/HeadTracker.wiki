@@ -61,3 +61,6 @@ If your curious what calibration data was recorded you can see it in the Diagnos
   * **You will sometimes get "Trainer Connection Lost" on the Frsky while connected to the PC** It appears stable after you disconnect. (I'm working on this issue, too much data transfer with gui on)
 * If your not a feature it's best to leave it **Disabled**
 * Remember to click **Save to NVM** to save it to flash or you will loose these settings on reset 
+* After a reset it takes a few seconds for the pan axis to stabilize the filters, just rotate a few times and should be okay.
+* Low Pass Filters adjust slows the response from the tracker to the transmitter. Lower values filter more.
+* The GUI appears a little slow on the updates. The actual servo output is quite a bit faster, don't worry.
