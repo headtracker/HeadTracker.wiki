@@ -1,11 +1,11 @@
 ## Whats needed to Build tracker with a Arduino Nano with a BNO055 sensor
 
-1) Arduino Nano - Amazon/Ebay/Many Places.
-2) BNO055 Sensor Board - Ebay/Adafruit, https://www.adafruit.com/product/4646, I got mine on ebay, photo below search for BNO055
-3) Soldering Iron
-4) Short pieces of wire
-5) 3.5mm mono stereo cable
-6) Small Push Button Switch, for resetting zero
+1. Arduino Nano - Amazon/Ebay/Many Places.
+1. BNO055 Sensor Board - Ebay/Adafruit, https://www.adafruit.com/product/4646, I got mine on ebay, photo below search for BNO055
+1. Soldering Iron
+1. Short pieces of wire
+1. 3.5mm mono stereo cable
+1. Small Push Button Switch, for resetting zero
 
 ![alt text](https://github.com/dlktdr/HeadTracker/blob/master/docs/BNO055.jpg?raw=true)
 
