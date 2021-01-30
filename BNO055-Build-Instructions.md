@@ -42,8 +42,7 @@
 
 ## Errors
 If you get,
-"Ooops, no BNO055 detected ... Check your wiring or I2C ADDR!" - Check you have the proper firmware loaded with the correct BNO055 Address, if you use the board listed here you want the 0x29 address. If this is correct check your SCL and SDA wires are correct. Also check that both PS0 and PS1 are tied to ground.
-If still nothing make sure you have the proper voltage going to the board.
+"Ooops, no BNO055 detected ... Check your wiring or I2C ADDR!" - Check the board is powered from the proper 3.3 volts. Check your SCL and SDA wires are correct. Also check that both PS0 and PS1 are tied to ground. The new firmware autodetects the two possible I2C addresses so you no longer need to worry about this.
 
 ## Calibration
 Once your connected follow click Calibrate. This will guide you through a calibration procedure. Although this procedure isn't required it does reduce the time at start-up for the sensor to find magnetic north.
