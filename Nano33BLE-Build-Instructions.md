@@ -2,16 +2,22 @@
 
 * Arduino Nano 33 BLE (Or Sense)
 * A way to power the board.
-  * You can supply up to 21 volts to the board if you wire + to the Vin pin and - to a Gnd Pin. Allowing you to use a Y cable off your headset battery.
+  * You can supply up to 20 volts to the board if you wire + to the Vin pin and - to a Gnd Pin. Allowing you to use a Y cable off your headset battery.
   * If your headset has a powered USB port using a Micro-Micro Usb cable between the two is the easiest.
-* A push button switch if you want a physical way to reset zero. With the BLE Sense board you can reset by waving over the top of the board. and this isn't needed.
+* A push button switch if you want a physical way to reset zero. With the BLE Sense board you can reset by waving over the top of the board and this isn't required.
 * A way of getting the data into your transmitter
   * PPM/Trainer output cable - You will need a 3.5mm Mono Audio cable for most transmitters which one side will be soldered to two pins of the NanoBLE
   * FRSky Para Trainer - No additional items required
   * To a remote HM10+NANO receiver (**NOTE:** Not working yet, stay tuned) If you really can't stand the wire.
 
 ## Assembly
-1. Connect your method of powering the board
+1. Connect your method of powering the board. If your not powering via the USB port be sure to not power the boards +Vin pin from anything more than 20V.
+1. If your using a physical trainer cable (3.5mm mono audio) Connect the tip pin to D10 and the base to a Gnd pin. (You can actually use any D pin on the BLE, D10 is just the default)
+1. If you want to use a physical switch solder on side of the button to D2 and the other to GND. (You can actually use any D# pin, D2 is just the default)
+
+![alt text](https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup.png)
+
+And that's it soo much easier!!!
 
 ## Programming
 1. Download the current release from https://github.com/dlktdr/HeadTracker and extract the zip file to a folder on your computer.
@@ -29,5 +35,28 @@
 * You will see a message pop up saying it hasn't been calibrated. You **must** calibrate this board before use. If you don't the output, especially in the PAN axis will be unstable.
 
 ## Calibration
-Click the calibrate button after your connected. This will start the wizard. 
+Click the calibrate button after your connected. This will start the wizard come up.
 
+1. Gyrometer Calibration - Gyro's always have some drift associated with them. This step will help remove some of that drift. Leave it completely still and wait for the blue values to stabilize, where you see minimal changes.
+1. Magnetometer Calibration - Every magnetometer will have offsets associated with the outputs depending on where you are in the world and what's mounted around it. The soldering process on the board affects the output as well. This is the most important step without a good mag cal your going to get drift in the pan axis. **Be sure to do this as far away from magnetic sources (computers, speakers, power cables, etc... as your USB cable length will allow* Nothing will show until you get a few data points received. After you rotate it around enough it will allow you to save
+![alt text](https://github.com/dlktdr/HeadTracker/raw/master/docs/ScreenCapture1009.png)![alt text](https://github.com/dlktdr/HeadTracker/raw/master/docs/ScreenCapture1010.png)
+
+If your curious what calibration data was recorded you can see it in the Diagnostics Window
+
+### NOTE: THE NanoBLE doesn't have a EEPROM on board so if you re-flash the program you will loose this calibration data. After you have your tracker setup please remember to save the config file to your computer and click the Save to NVM. You can then just connect and open your saved file and skip this step.
+
+## Usage
+* After your calibrated you should see the tracker responding to your motion input. 
+* Use the sliders on the Tilt,Roll,Pan to set your servo limits.
+* Use the gain sliders to adjust the sensitivity
+* Press Reset Center to simulate a button press
+* Center on Wave check box will reset the orientation to zero if you wave Left/Right, Up/Down over the gesture sensor
+* PPM Output Pin allows you to pick which pin you have your transmitter connected to
+* PPM Input Pin if your a ppm source and overriding a few channels and outputting ppm again set the pin here. (**NOTE NOT FUNCTINAL, Need to work on this**)
+* Bluetooth Mode - If you have a FRSky Para Transmitter you can wirelessly send the trainer data.
+  * Choose the Para Mode which will enable Bluetooth.
+  * On the FRSky Transmitter Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. You want to connect to this board. The current address is shown below the Bluetooth mode drop down.
+  * The Bluetooth address is random and can change on reset. Go into your transmitter and find the new one.
+  * **You will sometimes get "Trainer Connection Lost" on the Frsky while connected to the PC** It appears stable after you disconnect. (I'm working on this issue, too much data transfer with gui on)
+* If your not a feature it's best to leave it **Disabled**
+* Remember to click **Save to NVM** to save it to flash or you will loose these settings on reset 
