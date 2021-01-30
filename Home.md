@@ -2,17 +2,18 @@
 If you want to remote control a camera you are going to need a few things.
 
 * Sensor board which will mount to your headset
-  * Arduino BLE 33 Sense https://store.arduino.cc/usa/nano-33-ble-sense * **Recommended**
-  * Arduino BLE 33 https://store.arduino.cc/usa/nano-33-ble 
-  * Arduino Nano + BNO055 
+  * [Arduino BLE 33 Sense](https://store.arduino.cc/usa/nano-33-ble-sense) * **Recommended**
+  * [Arduino BLE 33](https://store.arduino.cc/usa/nano-33-ble)
+  * [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) and a [BNO055](
 * Camera gimbal with input support or a basic Tilt/Roll/Pan system
-  * 
+  * HakRC Storm32 (This was my first one)
+  * Tarot GOPRO T4-3D https://tarot-rc.com/tarot-gopro-t4-3d-dual-suspension-3-axis-gimbal-tl3d02-p2580270.html
   * 3D Printed One
     * https://www.thingiverse.com/thing:1246142
     * https://www.thingiverse.com/thing:3138478
-* FPV Headset
+* FPV Headset and Camera
 * A RC Transmitter with at least 3 free channels for Tilt / Roll and Pan Outputs and Supports Either,
-  * PPM/Trainer input
+  * PPM/Trainer input. Usually via a 3.5mm Mono Cable
   * FRSky Para Wireless Trainer System https://www.frsky-rc.com/how-to-use-para-wireless-trainer-system/
 
 ## 1 - Choosing a board 
@@ -21,15 +22,18 @@ You can sense the orientation of your FPV headset by using an IMU (Inertial Meas
 
 This software supports the three boards listed above. For new users I would recommend purchasing a Arduino Nano 33 BLE Sense. 
 
-The Arduino Nano 33 BLE Sense is an all in one solution, it has an IMU and sensors so you don't need to solder on extra switches.
+The Arduino Nano 33 BLE Sense is an all in one solution, it has an IMU and sensors so you don't need to solder on extra switches. If want a physical switch or intend to hide the Nano 33ble behind covers than just purchase the Nano33BLE and solder the switch to the pins and save a bit of money.
 
 ## 2 - Camera Gimbal
 
-There are lot of choices here from purchasing one 3D printing your own. I used a HaackRC storm32 controller on my first one but you can choose whatever you want
+There are lot of choices here from purchasing one to 3D printing your own. I used a HaackRC storm32 controller on my first one but you can choose whatever you want. It needs to support some kind of input from the RC receiver or in my case through a serial link from the flight controller.
+
+A 3d printed one and three servo's is a great cheap way to get started.
+
+## 3 - FPV Headset and Camera
+
+Once you have assembled the tracker you need to mount it to your headset. I used a bit of hot glue and stuck it to the top of mine. Most FPV headsets have a USB port on them. Using a [USB micro to USB micro cable](https://www.amazon.ca/CableCreation-Micro-Kindle-Android-Tablet/dp/B01M5GZ3N0/ref=sr_1_5?crid=FDU598PG0HPC&dchild=1&keywords=micro+to+micro+usb+cable&qid=1612026248&sprefix=micro+to+mic%2Caps%2C208&sr=8-5) you can power the tracker board this way. 
 
 Once you have your board mounted to your headset you have to zero it out so your camera and the way your facing line up. There are two ways to do this. 
 1. With a physical switch soldered to two pins
-2. With an onboard sensor that can detect gestures
-  ** If you have an FRSky with PARA support this is the simplest way no soldering required
-
-* Choose your desired board. Click the Link For Build Instructions
+2. With the onboard sensor that can detect gestures
