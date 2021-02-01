@@ -22,7 +22,7 @@ You can sense the orientation of your FPV headset by using an IMU (Inertial Meas
 
 This software supports the three boards listed above. For new users I would recommend purchasing a Arduino Nano 33 BLE Sense. 
 
-The Arduino Nano 33 BLE Sense is an all in one solution, it has an IMU and sensors so you don't need to solder on extra switches. If want a physical switch or intend to hide the Nano 33ble behind covers than just purchase the Nano33BLE and solder the switch to the pins and save a bit of money.
+The Arduino Nano 33 BLE or BLE Sense is an all in one solution, it has an IMU and sensors so you don't need to solder on extra switches. If want a physical switch or intend to hide the Nano 33ble behind covers than just purchase the Nano33BLE and solder the switch to the pins and save a bit of money.
 
 ### [Nano33BLE Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Build-Instructions) ** Recommended
 ### [BNO 055 Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/BNO055-Build-Instructions)
