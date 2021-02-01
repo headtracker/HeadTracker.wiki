@@ -19,7 +19,7 @@ There are three possible ways to hookup this head tracker.<br>
 ## Assembly
 1. Connect your method of powering the board. If your powering via battery be sure to use +Vin and gnd with a battery between 5-20Volts
 1. If your using a physical trainer cable (3.5mm mono audio) Connect the tip pin to D10 and the base to a Gnd pin. (You can actually use any D pin on the BLE, D10 is just the default)
-1. If you want to use a physical switch solder on side of the button to D2 and the other to GND. (You can actually use any D pin, D2 is just the default)
+1. If you want to use a physical switch solder button pins to D2 and the other to GND. (You can actually use any D pin, D2 is just the default)
 
 And that's it soo much easier!
 
