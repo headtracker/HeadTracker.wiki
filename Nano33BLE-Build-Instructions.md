@@ -69,4 +69,12 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Remember to click **Save to NVM** to save it to flash or you will loose these settings on reset 
 * After a reset it takes a few seconds for the pan axis to stabilize the filters, just rotate a few times and should be okay.
 * Low Pass Filters adjust slows the response from the tracker to the transmitter. Lower values filter more.
-* The GUI appears a little slow on the updates. The actual servo output is quite a bit faster, don't worry.
+
+## Known Issues
+* PPM input does not work. Haven't got around to it. Hasn't been important, I haven't seen a need for it personally. Really just needs a little code and testing
+* While connected to the GUI the PARA will disconnect. Intermittent and being difficult to track down. Working on it... Seems stable once gui is disconnected.
+* Gesture sensor not working? Please let me know if yours isn't working either. I think it's just my board. I've added a proximity setting / gesture 
+ to reset zero instead.
+* **DeserializeJson() Failed** in log - Change a value, then change it back to cause a resend. Due to a communication loss due to a patch to try to have a non-blocking serial library. (I could use help on this one)
+* Please make a report if others are found
+ 
