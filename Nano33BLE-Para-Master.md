@@ -6,7 +6,7 @@ Connect Your PPM output cable to D10 and GND. D10 should connect to the Tip, GND
 Attach power the same way you do with the the Main Tracker board
 
 ## Programming
-* In the Headtracker GUI firmware window select the **ArduinoNano33BLE - PPM PARA Master** one and upload it.
+* In the Headtracker GUI firmware window select **ArduinoNano33BLE - PPM PARA Master** and upload it. Be sure to make sure it's in programming mode by double tapping the reset button first then choosing the correct port.
 
 ## Usage
 
