@@ -1,6 +1,6 @@
 ## Whats needed to Build tracker with a Arduino Nano BLE
 
-* [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with wave)
+* [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with wave/proximity sense)
 * A way to power the board.
   * You can supply between 5 and 20 volts to the board if you wire + to the Vin pin and - to a Gnd Pin. Allowing you to use a Y cable off your headset battery.
   * If your headset has a powered USB port using a Micro-Micro Usb cable between the two is the easiest.
