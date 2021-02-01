@@ -10,6 +10,7 @@ Attach power the same way you do with the the Main Tracker board
 
 ## Usage
 
+* Place your remote in **Slave/Bluetooth** mode for this to work
 * There is no configuration with this firmware and it won't connect to the GUI. It connects to the first PARA Slave it finds. Receives the 8 channels and outputs them on the PPM pin.
 * The Blue LED on the board will light up when it's connected to a Master PARA device and data is being received.
 * You can open a serial monitor on this port if your having issues and want to see what's going on.
