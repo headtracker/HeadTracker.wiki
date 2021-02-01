@@ -4,7 +4,7 @@
 * A way to power the board.
   * You can supply between 5 and 20 volts to the board if you wire + to the Vin pin and - to a Gnd Pin. Allowing you to use a Y cable off your headset battery.
   * If your headset has a powered USB port using a Micro-Micro Usb cable between the two is the easiest.
-* A [push button](https://www.amazon.com/s?k=momentary+mini+switch&crid=2R6KXTK8A1LQD&sprefix=momentary+mini%2Caps%2C212&ref=nb_sb_ss_ts-a-p_1_14) switch if you want a physical way to reset zero. With the BLE Sense board you can reset by waving over the top of the board and this isn't required.
+* A [push button](https://www.amazon.com/s?k=momentary+mini+switch&crid=2R6KXTK8A1LQD&sprefix=momentary+mini%2Caps%2C212&ref=nb_sb_ss_ts-a-p_1_14) switch if you want a physical way to reset zero. With the BLE Sense board you can reset by putting you hand close to the board and this isn't required.
 * A way of getting the data into your transmitter
   * PPM/Trainer output cable - You will need a [3.5mm Mono Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) OR [make one](https://www.digikey.ca/en/products/detail/schurter-inc/4832-1220/2646629) for most transmitters which will be soldered to two pins of the NanoBLE. Check the manual of your transmitter for the right connector.
   * FRSky Para Trainer - No additional items required
