@@ -10,12 +10,16 @@
   * FRSky Para Trainer - No additional items required
   * Using another Arduino Nano 33 BLE(non-Sense) as a PPM wireless link
 
+## Options
+There are three possible ways to hookup this head tracker.<br>
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png"  width="600"><br>
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup2.png"  width="600"><br>
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup3.png"  width="600">
+
 ## Assembly
 1. Connect your method of powering the board. If your powering via battery be sure to use +Vin and gnd with a battery between 5-20Volts
 1. If your using a physical trainer cable (3.5mm mono audio) Connect the tip pin to D10 and the base to a Gnd pin. (You can actually use any D pin on the BLE, D10 is just the default)
 1. If you want to use a physical switch solder on side of the button to D2 and the other to GND. (You can actually use any D pin, D2 is just the default)
-
-![alt text](https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup.png)
 
 And that's it soo much easier!
 
@@ -28,6 +32,8 @@ And that's it soo much easier!
 1. A list of current available firmware files is presented. Highlight the one you want and click **Upload Selected**.
 1. It should show the status and show pop up Programming Successful!
 1. Close the firmware window
+
+Note: If your using the wireless bridge method to hook up. Program the board with the PPM wire going to your remote with the **ArduinoNano33BLE - PPM/PARA Slave** choice in the uploader window.
 
 ## Connecting to the board
 * Be sure the board is connected to your computer
