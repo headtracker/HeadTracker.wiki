@@ -13,7 +13,7 @@ If you want to remote control a camera you are going to need a few things.
     * https://www.thingiverse.com/thing:3138478
 * FPV Headset and Camera
 * A RC Transmitter with at least 3 free channels for Tilt / Roll and Pan Outputs and Supports Either,
-  * PPM/Trainer input. You will need a 3.5mm **mono** audio cable. Or whatever your transmitter uses.
+  * PPM/Trainer input. You will need a 3.5mm **mono** audio cable or whatever your connector your transmitter uses. Please refer to your manual.
   * [FRSky Para Wireless Trainer System](https://www.frsky-rc.com/how-to-use-para-wireless-trainer-system/)
 
 ## 1 - Choosing a board 
