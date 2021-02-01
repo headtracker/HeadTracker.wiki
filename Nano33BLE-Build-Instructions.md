@@ -21,8 +21,6 @@ There are three possible ways to hookup this head tracker.<br>
 1. If your using a physical trainer cable (3.5mm mono audio) Connect the tip pin to D10 and the base to a Gnd pin. (You can actually use any D pin on the BLE, D10 is just the default)
 1. If you want to use a physical switch solder button pins to D2 and the other to GND. (You can actually use any D pin, D2 is just the default)
 
-And that's it soo much easier!
-
 ## Programming
 1. Download the current release from https://github.com/dlktdr/HeadTracker and extract the zip file to a folder on your computer.
 1. Open Headtracker.exe file from the extracted folder.
