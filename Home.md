@@ -7,8 +7,7 @@ If you want to remote control a camera you are going to need a few things.
   * [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) and a [BNO055](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=BNO055&_sacat=0)
 * Camera gimbal with input support or a basic Tilt/Roll/Pan mount. Lots of choices here.
   * HakRC Storm32 (This was my first one)
-  * Tarot GOPRO T4-3D https://tarot-rc.com/tarot-gopro-t4-3d-dual-suspension-3-axis-gimbal-tl3d02-p2580270.html
-  * 3D Printed One with RC servos
+  * 3D Printed with servos
     * https://www.thingiverse.com/thing:1246142
     * https://www.thingiverse.com/thing:3138478
 * FPV Headset and Camera
