@@ -12,9 +12,9 @@
 
 ## Options
 There are three possible ways to hookup this head tracker.<br>
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png"  width="600"><br>
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup2.png"  width="600"><br>
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup3.png"  width="600">
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png"  width="800"><br>
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup2.png"  width="800"><br>
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup3.png"  width="800">
 
 ## Assembly
 1. Connect your method of powering the board. If your powering via battery be sure to use +Vin and gnd with a battery between 5-20Volts
