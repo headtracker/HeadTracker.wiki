@@ -41,7 +41,7 @@ Note: If your using the wireless bridge method to hook up. Program the board wit
 ## Calibration
 Click the calibrate button after your connected. This will start the wizard come up.
 
-1. Gyrometer Calibration - Gyro's always have some drift associated with them. This step will help remove some of that drift. Leave it completely still and wait for the blue values to stabilize, where you see minimal changes. ** Can take up to a minute **
+1. Gyrometer Calibration - Gyro's always have some drift associated with them. This step will help remove some of that drift. Leave it completely still and wait for the blue values to stabilize, where you see minimal changes. **Can take up to a minute**
 1. Magnetometer Calibration - Every magnetometer will have offsets associated with the outputs depending on what permanent magnetic sources and permeable elements are mounted around it. The soldering process affects the sensor of the chip as well. This is the most important step without a good magnetic calibration your going to get drift/instability in the pan axis. **Be sure to do this as far away from magnetic sources (computers, speakers, power cables, etc... as your USB cable length will allow. You will not see anything until you get a few data points received and it centers. After you rotate it around enough it will allow you to save.
 <img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/ScreenCapture1009.png"  width="300">
 <img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/ScreenCapture1010.png"  width="300">
