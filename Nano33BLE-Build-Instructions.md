@@ -39,7 +39,7 @@ Note: If your using the wireless bridge method to hook up. Program the board wit
 * You will see a message pop up saying it hasn't been calibrated. You **MUST** calibrate this board before use. If you don't the output, especially in the PAN axis will be unstable.
 
 ## Calibration
-Click the calibrate button after your connected. This will start the wizard come up.
+Click the calibrate button after your connected. This will start the wizard.
 
 1. Gyrometer Calibration - Gyro's always have some drift associated with them. This step will help remove some of that drift. Leave it completely still and wait for the blue values to stabilize, where you see minimal changes. **Can take up to a minute**
 1. Magnetometer Calibration - Every magnetometer will have offsets associated with the outputs depending on what permanent magnetic sources and permeable elements are mounted around it. The soldering process affects the sensor of the chip as well. 
