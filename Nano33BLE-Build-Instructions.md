@@ -28,7 +28,7 @@ There are three possible ways to hookup this head tracker.<br>
 1. **Quickly press the white reset button twice on the Nano 33 BLE** to put it into programming mode. The amber led should go dim..bright..dim..bright
 1. The com port will likely change when it's in programming mode. Use the refresh button beside the com port list to update and pick the right one.
 1. A list of current available firmware files is presented. Highlight the one you want and click **Upload Selected**.
-1. It should show the status and show pop up Programming Successful!
+1. It should show the status then Programming Successful!
 1. Close the firmware window
 
 Note: If your using the wireless bridge method to hook up. Program the board with the PPM wire going to your remote with the **ArduinoNano33BLE - PPM/PARA Slave** choice in the uploader window.
@@ -36,7 +36,7 @@ Note: If your using the wireless bridge method to hook up. Program the board wit
 ## Connecting to the board
 * Be sure the board is connected to your computer
 * Choose the correct Com Port from the list and click connect (You may need to refresh the list). After a second you should see **HT: Sending Settings!** in the log.
-* You will see a message pop up saying it hasn't been calibrated. You **must** calibrate this board before use. If you don't the output, especially in the PAN axis will be unstable.
+* You will see a message pop up saying it hasn't been calibrated. You **MUST** calibrate this board before use. If you don't the output, especially in the PAN axis will be unstable.
 
 ## Calibration
 Click the calibrate button after your connected. This will start the wizard come up.
@@ -48,31 +48,29 @@ Click the calibrate button after your connected. This will start the wizard come
 
 If your curious what calibration data was recorded you can see it in the Diagnostics Window
 
-**NOTE:** THE NanoBLE doesn't have a EEPROM on board so if you re-flash the program you will loose this calibration data. After you have your tracker setup please remember to save the config file to your computer and click the Save to NVM. You can then just connect and open your saved file and skip this step.
+**NOTE:** THE NanoBLE doesn't have a EEPROM on board so if you re-flash the program you will loose this calibration data. After you have your tracker setup please remember to save the config file to your computer as well as Save to NVM. If you do re-flash just connect and open your saved settings.
 
 ## Usage
 * After your calibrated you should see the tracker responding to your motion input. 
-* Use the sliders on the Tilt,Roll,Pan to set your servo limits.
-* Use the gain sliders to adjust the sensitivity
+* Use the sliders on the Tilt, Roll and Pan to set your servo limits.
+* Use the gain sliders to adjust the sensitivity (How much travel they have)
 * Press Reset Center to simulate a button press
 * Center on Wave check box will reset the orientation to zero if you wave Left/Right, Up/Down over the gesture sensor
 * PPM Output Pin allows you to pick which pin you have your transmitter connected to
 * PPM Input Pin if your using a ppm source and overriding channels and outputting ppm again set the input pin here. (**NOTE NOT FUNCTINAL, Need to work on this**)
 * Bluetooth Mode - If you have a FRSky Para Transmitter you can wirelessly send the trainer data.
-  * Choose the Para Mode which will enable Bluetooth.
-  * On the FRSky Transmitter Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. You want to connect to this board. The current address is shown below the Bluetooth mode drop down.
-  * The Bluetooth address is random and can change on reset. Go into your transmitter and find the new one.
-  * **You will sometimes get "Trainer Connection Lost" on the Frsky while connected to the PC** It appears stable after you disconnect. (I'm working on this issue, too much data transfer with gui on)
-* If your not a feature it's best to leave it **Disabled**
-* Remember to click **Save to NVM** to save it to flash or you will loose these settings on reset 
-* After a reset it takes a few seconds for the pan axis to stabilize the filters, just rotate a few times and should be okay.
+  * Choose the Para Mode in the GUI which will enable it.
+  * On the FRSky Transmitter Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. You want to connect to this board. The current address is shown below the Bluetooth mode drop down. Be patient after you click the button, it takes a bit for it to find available devices.
+  * **You will sometimes get "Trainer Connection Lost" on the transmitter while connected to the PC** It appears stable after you disconnect. (Working on a solution, may have found the cause..)
+* If your not using a feature it's best to leave it **Disabled**
+* Remember to click **Save to NVM** to save it to flash or you will loose these settings on reset.
+* After a reset it takes a few seconds for the pan axis to stabilize the filters, just move a bit it will stabilize. 
 * Low Pass Filters adjust slows the response from the tracker to the transmitter. Lower values filter more.
 
 ## Known Issues
-* PPM input does not work. Haven't got around to it. Hasn't been important, I haven't seen a need for it personally. Really just needs a little code and testing
-* While connected to the GUI the PARA will disconnect. Intermittent and being difficult to track down. Working on it... Seems stable once gui is disconnected.
+* PPM input does not work. I've disabled it for the time being. Due to the nature of using interrupts to measure the pulses it was highly unstable. Currently working on this one. Have a solution just have to implement it.
+* While connected to the GUI using PARA it will disconnect. Intermittent and being difficult to track down. Working on it... Seems stable once gui is disconnected. **Update... I've found its related to something in the Gesture library or IC.. Stay tuned.. Also probably related to the issue below**
 * Gesture sensor not working? Please let me know if yours isn't working either. I think it's just my board. I've added a proximity setting / gesture 
  to reset zero instead.
-* **DeserializeJson() Failed** in log - Change a value, then change it back to cause a resend. Due to a communication loss due to a patch to try to have a non-blocking serial library. (I could use help on this one)
-* Please make a report if others are found
+* **DeserializeJson() Failed** in log - Change a value, then change it back to cause a resend. Due to a communication loss due to a patch to try to have an iffy? non-blocking serial library. (I could use help on this one)
  
