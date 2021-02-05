@@ -71,9 +71,8 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Low Pass Filters adjust slows the response from the tracker to the transmitter. Lower values filter more.
 
 ## Known Issues
-* PPM input does not work. I've disabled it for the time being. Due to the nature of using interrupts to measure the pulses it was highly unstable. Currently working on this one. Have a solution just have to implement it.
 * While connected to the GUI using PARA it will disconnect. Intermittent and being difficult to track down. Working on it... Seems stable once gui is disconnected. **Update... I've found its related to something in the Gesture library or IC.. Stay tuned.. Also probably related to the issue below**
 * Gesture sensor not working? Please let me know if yours isn't working either. I think it's just my board. I've added a proximity setting / gesture 
- to reset zero instead.
-* **DeserializeJson() Failed** in log - Change a value, then change it back to cause a resend. Due to a communication loss due to a patch to try to have an iffy? non-blocking serial library. (I could use help on this one)
+ to reset zero instead. - Update (Disabled gestures, proximity still active)
+* **DeserializeJson() Failed** in log - Change a value, then change it back to cause a resend. Due to a communication loss due to a patch to try to make a iffy? non-blocking serial library. (I could use help on this one)
  
