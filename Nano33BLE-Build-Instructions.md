@@ -1,12 +1,12 @@
-## Whats needed to Build tracker with a Arduino Nano BLE
+## What's needed to Build tracker with a Arduino Nano BLE
 
-* [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with wave/proximity sense)
+* [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with proximity sensor)
 * A way to power the board.
   * You can supply between 5 and 20 volts to the board if you wire + to the Vin pin and - to a Gnd Pin. Allowing you to use a Y cable off your headset battery.
   * If your headset has a powered USB port using a Micro-Micro Usb cable between the two is the easiest.
 * A [push button](https://www.amazon.com/s?k=momentary+mini+switch&crid=2R6KXTK8A1LQD&sprefix=momentary+mini%2Caps%2C212&ref=nb_sb_ss_ts-a-p_1_14) switch if you want a physical way to reset zero. With the BLE Sense board you can reset by putting you hand close to the board and this isn't required.
 * A way of getting the data into your transmitter
-  * PPM/Trainer output cable - You will need a [3.5mm Mono Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) OR [make one](https://www.digikey.ca/en/products/detail/schurter-inc/4832-1220/2646629) for most transmitters which will be soldered to two pins of the NanoBLE. Check the manual of your transmitter for the right connector.
+  * PPM/Trainer output cable - You will need a [3.5mm Mono Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) OR [make one](https://www.digikey.ca/en/products/detail/schurter-inc/4832-1220/2646629) which will be soldered to two pins of the NanoBLE. Check the manual of your transmitter to verify the right connector.
   * FRSky Para Trainer - No additional items required
   * Using another Arduino Nano 33 BLE(non-Sense) as a PPM wireless link. See https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Para-Master
 
@@ -51,7 +51,7 @@ This is the most important step without a good magnetic calibration your going t
 
 If your curious what calibration data was recorded you can see it in the Diagnostics Window
 
-**NOTE:** THE NanoBLE doesn't have a EEPROM on board so if you re-flash the program you will loose this calibration data. After you have your tracker setup please remember to save the config file to your computer as well as Save to NVM. If you do re-flash just connect and open your saved settings.
+**NOTE:** THE Nano33BLE doesn't have a EEPROM on the board so if you re-flash the program you will loose this calibration data. After you have your tracker setup please remember to save the config file to your computer as well as Save to NVM. If you do re-flash just connect then open your saved settings to restore.
 
 ## Usage
 * After your calibrated you should see the tracker responding to your motion input. 
@@ -60,7 +60,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Press Reset Center to simulate a button press
 * Center on Wave check box will reset the orientation to zero if you wave Left/Right, Up/Down over the gesture sensor
 * PPM Output Pin allows you to pick which pin you have your transmitter connected to
-* PPM Input Pin if your using a ppm source and overriding channels and outputting ppm again set the input pin here. (**NOTE NOT FUNCTINAL, Need to work on this**)
+* PPM Input Pin if your using a ppm source and overriding channels and outputting ppm again set the input pin here. **The BLE33 is a 3.3V device, check your ppm signal. If you have a 5v or 7v signal this will damage the BLE33. You need to use a voltage divider with two resistors** See here for details
 * Bluetooth Mode - If you have a FRSky Para Transmitter you can wirelessly send the trainer data.
   * Choose the Para Mode in the GUI which will enable it.
   * On the FRSky Transmitter Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. You want to connect to this board. The current address is shown below the Bluetooth mode drop down. Be patient after you click the button, it takes a bit for it to find available devices.
@@ -71,8 +71,5 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Low Pass Filters adjust slows the response from the tracker to the transmitter. Lower values filter more.
 
 ## Known Issues
-* While connected to the GUI using PARA it will disconnect. Intermittent and being difficult to track down. Working on it... Seems stable once gui is disconnected. **Update... I've found its related to something in the Gesture library or IC.. Stay tuned.. Also probably related to the issue below**
-* Gesture sensor not working? Please let me know if yours isn't working either. I think it's just my board. I've added a proximity setting / gesture 
- to reset zero instead. - Update (Disabled gestures, proximity still active)
+* While connected to the GUI using PARA it will disconnect. Intermittent and being difficult to track down. Working on it... Stable once GUI is disconnected. **Update... I've found its related to something in the Gesture library or IC.. Stay tuned.. Also probably related to the issue below**
 * **DeserializeJson() Failed** in log - Change a value, then change it back to cause a resend. Due to a communication loss due to a patch to try to make a iffy? non-blocking serial library. (I could use help on this one)
- 
