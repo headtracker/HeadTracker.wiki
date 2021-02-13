@@ -31,7 +31,7 @@ There are three possible ways to hookup this head tracker.<br>
 1. It should show the status then Programming Successful!
 1. Close the firmware window
 
-Note: If your using the wireless bridge method to hook up. Program the board with the PPM wire going to your remote with the **ArduinoNano33BLE - PPM/PARA Slave** choice in the uploader window.
+Note: If your using the wireless bridge method #3 to hook up. Program the slave board with the **ArduinoNano33BLE - PPM/PARA Slave** choice in the uploader window. **You will not be able to connect to this board from the GUI**
 
 ## Connecting to the board
 * Be sure the board is connected to your computer
@@ -64,12 +64,10 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Bluetooth Mode - If you have a FRSky Para Transmitter you can wirelessly send the trainer data.
   * Choose the Para Mode in the GUI which will enable it.
   * On the FRSky Transmitter Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. You want to connect to this board. The current address is shown below the Bluetooth mode drop down. Be patient after you click the button, it takes a bit for it to find available devices.
-  * **You will sometimes get "Trainer Connection Lost" on the transmitter while connected to the PC** It appears stable after you disconnect. (Working on a solution, may have found the cause..)
 * If your not using a feature it's best to leave it **Disabled**
 * Remember to click **Save to NVM** to save it to flash or you will loose these settings on reset.
 * After a reset it takes a few seconds for the pan axis to stabilize the filters, just move a bit it will stabilize. 
 * Low Pass Filters adjust slows the response from the tracker to the transmitter. Lower values filter more.
 
 ## Known Issues
-* While connected to the GUI using PARA it will disconnect. Intermittent and being difficult to track down. Working on it... Stable once GUI is disconnected. **Update... I've found its related to something in the Gesture library or IC.. Stay tuned.. Also probably related to the issue below**
-* **DeserializeJson() Failed** in log - Change a value, then change it back to cause a resend. Due to a communication loss due to a patch to try to make a iffy? non-blocking serial library. (I could use help on this one)
+* While connected to the GUI using PARA it will disconnect "Trainer connection lost". Intermittent and being difficult to track down. Working on it... Stable once GUI is disconnected. The I2C sensor reading takes up soo much CPU along with Serial Data it causes a glitch in the Bluetooth library. **Until this is sorted out please "Save to NVM" and reset the board.**
