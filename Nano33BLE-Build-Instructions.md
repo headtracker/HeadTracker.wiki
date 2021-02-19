@@ -31,7 +31,7 @@ There are three possible ways to hookup this head tracker.<br>
 1. It should show the status then Programming Successful!
 1. Close the firmware window
 
-Note: If your using the wireless bridge method #3 to hook up. Program the slave board with the **ArduinoNano33BLE - PPM/PARA Slave** choice in the uploader window. **You will not be able to connect to this board from the GUI**
+Note: If your using the wireless bridge method #3 to hook up. Program the slave board with the **ArduinoNano33BLE - PPM PARA Master** choice in the uploader window. **You will not be able to connect to this board from the GUI**
 
 ## Connecting to the board
 * Be sure the board is connected to your computer
