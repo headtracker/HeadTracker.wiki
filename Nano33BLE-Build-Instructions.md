@@ -63,11 +63,11 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * PPM Input Pin if your using a ppm source and overriding channels and outputting ppm again set the input pin here. **The BLE33 is a 3.3V device, check your ppm signal. If you have a 5v or 7v signal this will damage the BLE33. You need to use a voltage divider with two resistors** See here for details
 * Bluetooth Mode - If you have a FRSky Para Transmitter you can wirelessly send the trainer data.
   * Choose the Para Mode in the GUI which will enable it.
-  * On the FRSky Transmitter Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. You want to connect to this board. The current address is shown below the Bluetooth mode drop down. Be patient after you click the button, it takes a bit for it to find available devices.
+  * On the FRSky Transmitter Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. The current address is shown below the Bluetooth mode drop down in the GUI. Be patient after you click the button, it takes a bit for it to find available devices.
 * If your not using a feature it's best to leave it **Disabled**
 * Remember to click **Save to NVM** to save it to flash or you will loose these settings on reset.
 * After a reset it takes a few seconds for the pan axis to stabilize the filters, just move a bit it will stabilize. 
-* Low Pass Filters adjust slows the response from the tracker to the transmitter. Lower values filter more.
+* Low Pass Filters adjust the response from the tracker to the transmitter. Lower values filter more.
 
 ## Known Issues
 * While connected to the GUI using PARA it will disconnect "Trainer connection lost". Intermittent and being difficult to track down. Working on it... Stable once GUI is disconnected. The I2C sensor reading takes up soo much CPU along with Serial Data it causes a glitch in the Bluetooth library. **Until this is sorted out please "Save to NVM" and reset the board.**
