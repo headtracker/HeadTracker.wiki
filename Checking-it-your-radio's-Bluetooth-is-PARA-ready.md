@@ -9,3 +9,5 @@ There should be a button for notify on your phone. Click this button and you wil
 If you see this data it will work!
 
 Included a photo of the steps in BLE scanner app.
+
+![](https://github.com/dlktdr/HeadTracker/raw/master/docs/ParaCheck.png)
