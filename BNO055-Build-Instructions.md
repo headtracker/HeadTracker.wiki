@@ -46,7 +46,7 @@ If you get,
 "Ooops, no BNO055 detected ... Check your wiring or I2C ADDR!" - Check the board is powered from the proper 3.3 volts. Check your SCL and SDA wires are correct. Also check that both PS0 and PS1 are tied to ground. The new firmware autodetects the two possible I2C addresses so you no longer need to worry about this.
 
 ## Calibration
-Once your connected follow click Calibrate. This will guide you through a calibration procedure. Although this procedure isn't required it does reduce the time at start-up for the sensor to find magnetic north.
+Once your connected click Calibrate. This will guide you through a calibration procedure. Although this procedure isn't required it does reduce the time at start-up for the sensor to find magnetic north.
 
 ## Alternate orientations
 You can mount the board in many orientations 48 to be exact. I don't have an easy way to find the correct settings at the moment. You will have to cycle through the Axis Sign and Remapping choices. Be sure to have "Show Raw Data" on when trying to find the correct one. This will remove any offsets from pressing the zero button. Hold your headset in a level orientation. Cycle through the choices until the tilt and roll on the graph are near zero. Ignore the pan until you have both tilt and roll at or near zero. Then check pan, remember you will have to always manually zero this one.
