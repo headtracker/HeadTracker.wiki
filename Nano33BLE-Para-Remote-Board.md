@@ -13,12 +13,12 @@ You can use a second Nano33BLE as a wireless bridge to allow removal of the cabl
 
 ## Usage
 
-* Place your remote in **Slave/Bluetooth** mode for this to work
-* There is no configuration with this firmware and it won't connect to the GUI. It connects to the first PARA Slave it finds. Receives the 8 channels and outputs them on the PPM pin (D10, not adjustable).
-* The Blue LED on the board will light up when it's connected to a Master PARA device and data is being received.
+* There is no configuration with this firmware and it won't connect to the GUI. It connects to the first PARA device it finds. Receives the 8 channels and outputs them on the PPM pin (D10, not adjustable).
+* The Blue LED on the board will light up when it's connected to a The PARA device and data is being received.
 * You can open a serial monitor on this port if your having issues and want to see what's going on.
-## Source Code
+* You can test the connection to this board from a FRsky PARA radio. Put the radio in "Slave/Bluetooth" trainer mode. Power up the board and you will see the blue light come on and the radio will show connected and the address of the board. All channel outputs should be seen on the PPM output.
 
+## Source Code
 The code for this project is under https://github.com/dlktdr/Para_Master
 
 
