@@ -1,5 +1,6 @@
-## Building a Head Tracker with an Arduino Nano 33 BLE
+# Building a Head Tracker with an Arduino Nano 33 BLE
 
+## Required items
 * [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with proximity sensor)
 * A way to power the board.
   * You can supply between 5 and 20 volts to the board. Wire the positive(+) to the Vin pin and negative(-) to a GND Pin. If your using a LiPo battery source, do not exceed 4s.
