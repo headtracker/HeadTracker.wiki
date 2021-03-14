@@ -70,7 +70,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 ## Usage
 * After your calibrated you should see the tracker responding to your motion input. 
 * Use the sliders on the Tilt, Roll and Pan to set your servo limits.
-* Use the gain sliders to adjust the sensitivity (How much travel they have)
+* Use the gain sliders to adjust the sensitivity to the tilt and roll
 * Press Reset Center to simulate a button press
 * Center on Wave checkbox will reset the orientation to zero if you wave Left/Right, Up/Down over the gesture sensor
 * PPM Output Pin allows you to pick which pin you have your radio connected to
@@ -84,24 +84,22 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * **After a reset it takes a while for the pan axis to stabilize and will drift for a while**
 * Low Pass Filters adjust the response from the tracker to the radio. Lower values filter more.
 
-##How to support this project
+## How to support this project
 * Your feedback, good or bad helps. Post on the RC Groups link above.
 * Did it work great and want to show off your build. Show it off on RC Groups too! Post your videos!
 * If you've designed a case or custom option let me know I can add a link to the wiki.
 * **Any issues with the GUI or tracker please add them here, not the forum** it's easier to keep track of them and search. 
 * Want to contribute? I have a list on the main page of features/issues to be resolved. Please fork this project, tackle one of them and create a pull request. Feel free to ask any questions along the way.
 * If you absolutely loved it, Donations would be muchly appreciated. I can pay back the debugger or buy a coffee to keep myself awake :) 
-<form action="https://www.paypal.com/donate" method="post" target="_top">
-<input type="hidden" name="hosted_button_id" value="NMU3B9Z82JB3A" />
-<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
-<img alt="" border="0" src="https://www.paypal.com/en_CA/i/scr/pixel.gif" width="1" height="1" />
-</form>
-
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
 
 ## Known Issues
 * While connected to the GUI using PARA it will disconnect "Trainer connection lost". Intermittent and being difficult to track down. Working on it. Stable once GUI is disconnected. The I2C sensor reading takes up so much CPU along with serial data it causes a glitch in the Bluetooth library. **Until this is sorted out please "Save to NVM" and reset the board.**
 * Some users have been getting "TLS initialization failed when you try to upload a firmware. This is due to a missing Visual C Runtime library OpenSSL uses. Please install [Microsoft Visual C Redistributable 2015](https://www.microsoft.com/en-ca/download/details.aspx?id=48145)
 * There are buttons that disappear after connecting that say start/stop and raw data, this is normal. They stay if you connect to the older BNO055.
+* Drift in the pan axis 
+  * This is normal on startup while the filters are stabilizing and will stop. How long it takes depends how far away from magnetic north it was rotated on power up. (I'll try to make this quicker)
+  * If you are still getting drift after there may be something interfering with the compass. Any magnetic fields, metal or power wiring too close to the sensor will cause issues. Re-calibrate with everything mounted to your headset and the headset powered up will help account for some of it. Try to keep power wiring away from the IC's as much as possible
 * If your still having a problem please check the [Current and Old Issues](https://github.com/dlktdr/HeadTracker/issues?q=is%3Aissue) in github. If not create a new issue and I will do my best to help out.
 
 ## Compiling Code
