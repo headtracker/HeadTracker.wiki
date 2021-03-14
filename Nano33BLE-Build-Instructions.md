@@ -18,8 +18,8 @@
 
 ## Options
 There are three possible ways to hookup this head tracker.<br><br>
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png"  width="800"><br>
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup2.png"  width="800"><br>
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png"  width="800"><br><br>
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup2.png"  width="800"><br><br>
 <img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup3.png"  width="800">
 
 ## Assembly
@@ -88,10 +88,9 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Your feedback, good or bad helps. Post on the RC Groups link above.
 * Did it work great and want to show off your build. Show it off on RC Groups too! Post your videos!
 * If you've designed a case or custom option let me know I can add a link to the wiki.
-* **Any issues with the GUI or tracker please add them here, not the forum** it's easier to keep track of them and search. 
-* Want to contribute? I have a list on the main page of features/issues to be resolved. Please fork this project, tackle one of them and create a pull request. Feel free to ask any questions along the way.
+* Want to contribute? I have a list on the main page of features/issues to be resolved. Please fork this project, tackle one of them and create a pull request. Feel free to ask any questions along the way. Send me a PM on the forum for my email address.
 * If you absolutely loved it, Donations would be muchly appreciated. I can pay back the debugger or buy a coffee to keep myself awake :) 
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
 
 ## Known Issues
 * While connected to the GUI using PARA it will disconnect "Trainer connection lost". Intermittent and being difficult to track down. Working on it. Stable once GUI is disconnected. The I2C sensor reading takes up so much CPU along with serial data it causes a glitch in the Bluetooth library. **Until this is sorted out please "Save to NVM" and reset the board.**
@@ -99,6 +98,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * There are buttons that disappear after connecting that say start/stop and raw data, this is normal. They stay if you connect to the older BNO055.
 * Drift in the pan axis 
   * This is normal on startup while the filters are stabilizing and will stop. How long it takes depends how far away from magnetic north it was rotated on power up. (I'll try to make this quicker)
+  * Be sure you are running Firmware version 0.72 or newer, old versions had a flaw in the calibration.
   * If you are still getting drift after there may be something interfering with the compass. Any magnetic fields, metal or power wiring too close to the sensor will cause issues. Re-calibrate with everything mounted to your headset and the headset powered up will help account for some of it. Try to keep power wiring away from the IC's as much as possible
 * If your still having a problem please check the [Current and Old Issues](https://github.com/dlktdr/HeadTracker/issues?q=is%3Aissue) in github. If not create a new issue and I will do my best to help out.
 
