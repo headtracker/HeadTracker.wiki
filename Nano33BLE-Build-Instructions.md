@@ -47,7 +47,7 @@ Note: If your using the wireless bridge method (Option 3) to hook up. Program th
 ## Connecting to the board
 * After flashing the firmware you can now connect to the board.
 * Refresh the COM port list
-* Choose the correct Com Port from the list then click "Connect". It will pause for a few seconds, and say "Waiting for board to boot..." After this it tries to determine which board is connected. You should see the 
+* Choose the correct Com Port from the list then click "Connect". It will pause for a few seconds, and say "Waiting for board to boot..." After this it tries to determine which board is connected. You should see the graph come to life.
 * You will see a message pop up saying it hasn't been calibrated. You **MUST** calibrate this board before use. If you don't the output, especially in the PAN axis will be unstable.
 
 ## Calibration
