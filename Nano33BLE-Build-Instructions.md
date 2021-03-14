@@ -11,8 +11,8 @@
   * PPM/Trainer output cable (Option 2) - You will need a [3.5mm Mono Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) OR [make one](https://www.digikey.ca/en/products/detail/schurter-inc/4832-1220/2646629) which will be soldered to two pins of the NanoBLE. Check the manual of your radio to verify the right connector and pin-out. A stereo cable should also work for most radios. The middle will not be used.
   * Using another Arduino Nano 33 BLE(non-Sense) as a PPM wireless link (Option 3) - See https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Para-Remote-Board
 
-### Please visit the forum at [RC Groups](https://www.rcgroups.com/forums/showthread.php?3822641-FPV-Head-Tracker-Single-board-wireless-easy) for discussion
-### If you have an issue with the GUI or the board please look at the known issues below. If that doesn't help add it here on github, not the forum. Other questions feel free to ask on the forum.
+#### Please visit the forum at [RC Groups](https://www.rcgroups.com/forums/showthread.php?3822641-FPV-Head-Tracker-Single-board-wireless-easy) for discussion
+#### If you have an issue with the GUI or the board please look at the known issues below. If that doesn't help add it here on github, not the forum. Other questions feel free to ask on the forum.
 
 ### Check out the build video by [Painless 360](https://youtu.be/Q9Av10UxBEI)
 
