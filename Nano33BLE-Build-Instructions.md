@@ -89,12 +89,12 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Did it work great and want to show off your build. Show it off on RC Groups too! Post your videos!
 * If you've designed a case or custom option let me know I can add a link to the wiki.
 * Want to contribute? I have a list on the main page of features/issues to be resolved. Please fork this project, tackle one of them and create a pull request. Feel free to ask any questions along the way. Send me a PM on the forum for my email address.
-* If you absolutely loved it, Donations would be muchly appreciated. I can pay back the debugger or buy a coffee to keep myself awake :) 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
+* If you absolutely loved it, Donations would be muchly appreciated. I can pay back the debugger or buy a coffee to keep myself awake :)
+<br>[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
 
 ## Known Issues
 * While connected to the GUI using PARA it will disconnect "Trainer connection lost". Intermittent and being difficult to track down. Working on it. Stable once GUI is disconnected. The I2C sensor reading takes up so much CPU along with serial data it causes a glitch in the Bluetooth library. **Until this is sorted out please "Save to NVM" and reset the board.**
-* Some users have been getting "TLS initialization failed when you try to upload a firmware. This is due to a missing Visual C Runtime library OpenSSL uses. Please install [Microsoft Visual C Redistributable 2015](https://www.microsoft.com/en-ca/download/details.aspx?id=48145)
+* Some users have been getting **TLS initialization failed** when you try to upload a firmware. This is due to a missing Visual C Runtime library OpenSSL uses. Please install [Microsoft Visual C Redistributable 2015](https://www.microsoft.com/en-ca/download/details.aspx?id=48145)
 * There are buttons that disappear after connecting that say start/stop and raw data, this is normal. They stay if you connect to the older BNO055.
 * Drift in the pan axis 
   * This is normal on startup while the filters are stabilizing and will stop. How long it takes depends how far away from magnetic north it was rotated on power up. (I'll try to make this quicker)
