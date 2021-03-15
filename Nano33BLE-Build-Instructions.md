@@ -72,7 +72,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Use the sliders on the Tilt, Roll and Pan to set your servo limits.
 * Use the gain sliders to adjust the sensitivity to the tilt and roll
 * Press Reset Center to simulate a button press
-* Center on Wave checkbox will reset the orientation to zero if you wave Left/Right, Up/Down over the gesture sensor
+* Reset on proximity checkbox will reset the orientation to zero when you place an object close to the proximity sensor.
 * PPM Output Pin allows you to pick which pin you have your radio connected to
 * PPM Input Pin if your using a ppm pass through this sets the input pin. **The BLE33 is a 3.3V device, check your ppm signal. If you have a 5v or 7v signal this will damage the BLE33. You need to use a voltage divider with two resistors** See here for details [PPM Input](https://github.com/dlktdr/HeadTracker/wiki/PPM-Input)
 * Bluetooth Mode - If you have a FRSky Para Radio you can wirelessly send the trainer data.
