@@ -12,7 +12,7 @@
   * Using another Arduino Nano 33 BLE(non-Sense) as a PPM wireless link (Option 3) - See https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Para-Remote-Board
 
 #### Please visit the forum at [RC Groups](https://www.rcgroups.com/forums/showthread.php?3822641-FPV-Head-Tracker-Single-board-wireless-easy) for discussion
-#### If you have an issue with the GUI or the board please look at the known issues below. If that doesn't help add it here on github, not the forum. Other questions feel free to ask on the forum.
+#### If you have an issue with the GUI or the board please look at the known issues below. If that doesn't help add it here on github, not the forum. It's easier to keep track of here. Other questions feel free to ask on the forum.
 
 ### Check out the build video by [Painless 360](https://youtu.be/Q9Av10UxBEI)
 
