@@ -99,7 +99,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Some users have been getting **TLS initialization failed** when you try to upload a firmware. This is due to a missing Visual C Runtime library OpenSSL uses. Please install [Microsoft Visual C Redistributable 2015](https://www.microsoft.com/en-ca/download/details.aspx?id=48145)
 * There are buttons that disappear after connecting that say start/stop and raw data, this is normal. They stay if you connect to the older BNO055.
 * Drift in the pan axis 
-  * This is normal on startup while the filters are stabilizing and will stop. How long it takes depends how far away from magnetic north it was rotated on power up. (I'll try to make this quicker)
+  * This is normal on startup while the filters are stabilizing and will stop. How long it takes depends how far away from magnetic north it was rotated on power up. (I'll try to make this quicker) **This has been fixed in Version 0.8, I will be releasing it soon.**
   * Be sure you are running Firmware version 0.72 or newer, old versions had a flaw in the calibration.
   * If you are still getting drift after there may be something interfering with the compass. Any magnetic fields, metal or power wiring too close to the sensor will cause issues. Re-calibrate with everything mounted to your headset and the headset powered up will help account for some of it. Try to keep power wiring away from the IC's as much as possible
 * If your still having a problem please check the [Current and Old Issues](https://github.com/dlktdr/HeadTracker/issues?q=is%3Aissue) in github. If not create a new issue and I will do my best to help out.
