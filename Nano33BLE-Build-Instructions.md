@@ -16,6 +16,8 @@
 
 ### Check out the build video by [Painless 360](https://youtu.be/Q9Av10UxBEI)
 
+Much thanks to Yuri for the BLE Para work + Madgwick initial orientation fix. Check out his project here. https://github.com/ysoldak/HeadTracker. Thank you to Dennis from the other, and everyone else that has contributed that got me into this and for the BNO code.
+
 ## Options
 There are three possible ways to hookup this head tracker.<br><br>
 <img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png"  width="800"><br><br>
