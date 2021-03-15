@@ -83,7 +83,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * If your not using a feature it's best to leave it disabled
 * Remember to click **Save to NVM** to save it to flash or you will lose these settings on reset.
 * Under file save your settings to the computer, if you need to flash again you can easily restore them.
-* **After a reset it takes a while for the pan axis to stabilize and will drift for a while**
+* After a reset it takes a while for the pan axis to stabilize and will drift for a while **Fixed in v0.8 w/initial orientation estimate**
 * Low Pass Filters adjust the response from the tracker to the radio. Lower values filter more.
 
 ## How to support this project
