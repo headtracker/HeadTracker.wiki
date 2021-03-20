@@ -8,7 +8,7 @@ There should be a button for notify on your phone. Click this button and you wil
 
 If you see this data it's in the correct format and should work but please note,
 
-**NOTE: The stand alone Horus module available ()[https://www.horusrc.com/en/frsky-transmitter-horus-x12s-bluetooth-module.html] is currently not sending data to the Head Tracker** I've ordered one for diagnostics but will be a while before it arrives.
+**NOTE: The stand alone Horus module available https://www.horusrc.com/en/frsky-transmitter-horus-x12s-bluetooth-module.html is currently not sending data to the Head Tracker** I've ordered one for diagnostics but will be a while before it arrives.
 
 I have included a photo of the steps in BLE scanner app.
 
