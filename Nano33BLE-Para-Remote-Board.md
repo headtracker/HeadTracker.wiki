@@ -19,7 +19,7 @@ You can use a second Nano33BLE as a wireless bridge to allow removal of the cabl
 * You can test the connection to this board from a FRsky PARA radio. Put the radio in "Slave/Bluetooth" trainer mode. Power up the board and you will see the blue light come on and the radio will show connected and the address of the board. All channel outputs should be seen on the PPM output.
 
 ## Source Code
-The code for this project is under https://github.com/dlktdr/Para_Master
+The code for this project is under https://github.com/dlktdr/Para_Master/tree/htcustom
 
 
 
