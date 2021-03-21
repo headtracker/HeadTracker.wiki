@@ -19,7 +19,7 @@ If you want to remote control a camera you are going to need a few things.
 
 You can sense the orientation of your FPV headset by using an IMU (Inertial Measurement Unit) which is a chip that can sense which way it's pointing relative to the earth. There are many such IC's available on the market today. 
 
-This software supports the three boards listed above. For new users I would recommend purchasing a Arduino Nano 33 BLE Sense. 
+This software supports the three boards listed above. I would suggest the Nano 33 BLE. I don't intend to support the BNO other than bug fixes.
 
 The Arduino Nano 33 BLE or BLE Sense is an all in one solution, it has an IMU and sensors so you don't need to solder on extra switches. If want a physical switch or intend to hide the Nano 33ble behind covers than purchase the basic Nano33BLE and solder a switch to save a bit of money.
 
