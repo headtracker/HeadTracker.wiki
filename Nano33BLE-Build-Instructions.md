@@ -1,5 +1,5 @@
-# Building a Head Tracker with an Arduino Nano 33 BLE
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
+# Building a Head Tracker with an Arduino Nano 33 BLE
 
 ## Required items
 * [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with proximity sensor)
@@ -93,14 +93,13 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * If you've designed a case or custom option let me know I can add a link to the wiki.
 * Want to contribute? I have a list on the main page of features/issues to be resolved. Please fork this project, tackle one of them and create a pull request. Feel free to ask any questions along the way. Send me a PM on the forum for my email address.
 * If you absolutely loved it, Donations would be muchly appreciated. I can pay back the debugger or buy a coffee to keep myself awake :)
-<br>
 
 ## Known Issues
 * While connected to the GUI using PARA it will disconnect "Trainer connection lost". Intermittent and being difficult to track down. Working on it. Stable once GUI is disconnected. The I2C sensor reading takes up so much CPU along with serial data it causes a glitch in the Bluetooth library. **Until this is sorted out please "Save to NVM" and reset the board.**
-* Some users have been getting **TLS initialization failed** when you try to upload a firmware. This is due to a missing Visual C Runtime library OpenSSL uses. Please install [Microsoft Visual C Redistributable 2015](https://www.microsoft.com/en-ca/download/details.aspx?id=48145)
-* There are buttons that disappear after connecting that say start/stop and raw data, this is normal. They stay if you connect to the older BNO055.
+* Some users have been getting **TLS initialization failed** when you try to upload a firmware. This is due to a missing Visual C Runtime library OpenSSL uses. Please install [Microsoft Visual C Redistributable 2015](https://www.microsoft.com/en-ca/download/details.aspx?id=48145) these files are included with new releases under the drivers folder in the zip.
+* There are buttons that disappear after connecting that say start/stop and raw data, this is normal. They stay if you connect to the older BNO055. (Changed in 0.8)
 * Drift in the pan axis 
-  * This is normal on startup while the filters are stabilizing and will stop. How long it takes depends how far away from magnetic north it was rotated on power up. (I'll try to make this quicker) **This has been fixed in Version 0.8, I will be releasing it soon.**
+  * This is normal on Startup while the filters are stabilizing and will stop. How long it takes depends how far away from magnetic north it was rotated on power up. (I'll try to make this quicker) **This has been fixed in Version 0.8**
   * Be sure you are running Firmware version 0.72 or newer, old versions had a flaw in the calibration.
   * If you are still getting drift after there may be something interfering with the compass. Any magnetic fields, metal or power wiring too close to the sensor will cause issues. Re-calibrate with everything mounted to your headset and the headset powered up will help account for some of it. Try to keep power wiring away from the IC's as much as possible
 * If your still having a problem please check the [Current and Old Issues](https://github.com/dlktdr/HeadTracker/issues?q=is%3Aissue) in github. If not create a new issue and I will do my best to help out.
