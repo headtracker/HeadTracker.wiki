@@ -1,4 +1,5 @@
 # Building a Head Tracker with an Arduino Nano 33 BLE
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
 
 ## Required items
 * [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with proximity sensor)
@@ -44,7 +45,7 @@ Check out [User Cases](https://github.com/dlktdr/HeadTracker/wiki/User-Built-Cas
 1. The amber led should now fast blink, indicating the software is running.
 1. Close the firmware window
 
-Note: If your using the wireless bridge method (Option 3) to hook up. Program the remote board with the **ArduinoNano33BLE - PPM PARA Master** choice in the uploader window. **Note: You will not be able to connect to this board from the GUI**
+Note: If your using the wireless bridge method (Option 3) to hook up. Program the remote board with the **ArduinoNano33BLE - PPM PARA Master** choice in the uploader window. **Note: You will not be able to connect to this board from the GUI** You cannot changed the pin numbers on this board, they are fixed.
 
 ## Connecting to the board
 * After flashing the firmware you can now connect to the board.
@@ -92,7 +93,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * If you've designed a case or custom option let me know I can add a link to the wiki.
 * Want to contribute? I have a list on the main page of features/issues to be resolved. Please fork this project, tackle one of them and create a pull request. Feel free to ask any questions along the way. Send me a PM on the forum for my email address.
 * If you absolutely loved it, Donations would be muchly appreciated. I can pay back the debugger or buy a coffee to keep myself awake :)
-<br>[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
+<br>
 
 ## Known Issues
 * While connected to the GUI using PARA it will disconnect "Trainer connection lost". Intermittent and being difficult to track down. Working on it. Stable once GUI is disconnected. The I2C sensor reading takes up so much CPU along with serial data it causes a glitch in the Bluetooth library. **Until this is sorted out please "Save to NVM" and reset the board.**
