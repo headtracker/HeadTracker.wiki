@@ -25,7 +25,7 @@
 ![alt text](https://github.com/dlktdr/HeadTracker/blob/master/docs/Hookup.png?raw=true)
 
 ## Programming
-1. Download the current release from https://github.com/dlktdr/HeadTracker and extract the zip file to a folder on your computer.
+1. Download the 0.72 release from https://github.com/dlktdr/HeadTracker and extract the zip file to a folder on your computer.
 1. Open Headtracker.exe file from the extracted folder.
 1. Choose **Firmware->Upload Firmware** from the menu.
 1. Be sure the board is connected and choose the Com Port from the list of choices. Use the refresh button beside the com port list to update.
