@@ -24,7 +24,7 @@ This software supports the three boards listed above. I would suggest the Nano 3
 The Arduino Nano 33 BLE or BLE Sense is an all in one solution, it has an IMU and sensors so you don't need to solder on extra switches. If want a physical switch or intend to hide the Nano 33ble behind covers than purchase the basic Nano33BLE and solder a switch to save a bit of money.
 
 ### [Nano33BLE Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Build-Instructions) ** Recommended
-### [BNO 055 Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/BNO055-Build-Instructions)
+### [BNO 055 Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/BNO055-Build-Instructions) ** No longer supported, bug fix only
 
 ## 2 - Camera Gimbal
 
