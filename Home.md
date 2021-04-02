@@ -41,6 +41,6 @@ Once you have your board mounted to your headset you have to zero it out so your
 
 ## 4 - RC Transmitter
 
-Your remote will need to accept a trainer input. Most modern remotes do this with a 3.5mm audio cable plugged into it. You can use a stereo one they do still work but you will only connect the tip and base the other wire will be unused.
+Your remote will need to accept a trainer input. Most radios do this with a 3.5mm audio cable.
 
 FRSky Para Remotes require no wires
