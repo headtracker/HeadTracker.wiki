@@ -1,4 +1,6 @@
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=NMU3B9Z82JB3A)
+![Discord](https://img.shields.io/discord/827622724565467196?style=flat-square)
+
 # Building a Head Tracker with an Arduino Nano 33 BLE
 
 ## Required items
