@@ -1,0 +1,30 @@
+## SBUS Output + Setup on a Radio Master TX16S
+
+Support for SBUS output is now supported on the Remote Board, see Option 3 for wiring. Main/Head board in alpha test, see [issue #27](https://github.com/dlktdr/HeadTracker/issues/27) for a test firmware.
+
+## Setup on Radio Master TX16S
+
+Thanks to [Rotorman/Risto](https://github.com/rotorman) for this guide.
+
+I flashed it to my Arduino Nano 33 BLE Sense. Enabled tilt, roll, pan as channels 9,10 and 11 and connected the Nano 33 BLE Sense using three wires to TX16S AUX1:
+
+### Connections
+* GND to GND
+* VIN to 5V pin of AUX1, and
+* TX of Nano P1.03 (=non-inverted SBUS output) to RX of TX16S.
+* TX16S AUX1 TX remains unconnected. The Arduino Nano 33 BLE Sense gets powered via RadioMaster TX16S AUX port, no extra power required.
+
+### Settings in OpenTX
+* SYSTEM -> HARDWARE -> Serial port (TTL) set to SBUS Trainer.
+* In MODEL -> SPECIAL FUNCTIONS, configured SF1 to SC up as Trainer Chans and enabled it.
+* In MODEL -> MODEL SETUP -> Trainer, set Mode to Master/Serial.
+* By going into (long roller press) Monitors -> Channels Monitor 9 to 16 and flipping Switch C up, I can nicely see channel 9, 10 and 11 match the head tracker = Arduino Nano 33 BLE Sense orientation.
+
+### Connection Diagram
+
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookupRMTX16S.png"  width="800"><br><br>
+
+
+
+
+
