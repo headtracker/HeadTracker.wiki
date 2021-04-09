@@ -1,4 +1,4 @@
-## SBUS Output + Setup on a Radio Master TX16S + Taranis
+# SBUS Output + Setup on a Radio Master TX16S + Taranis
 
 Support for SBUS output is now supported on the Remote Board, see Option 3 for wiring. Main/Head board in alpha test, see [issue #27](https://github.com/dlktdr/HeadTracker/issues/27) for a test firmware.
 
@@ -34,6 +34,8 @@ Pins,
 * 2 (VMAIN)
 * 4 (UART_R-SBUS_INPUT)
 
+<img src="https://user-images.githubusercontent.com/16260816/113578745-33aa1500-961b-11eb-9a73-cab76ea4911d.PNG" width="800"><br><br>
 <img src="https://user-images.githubusercontent.com/16260816/113579100-b9c65b80-961b-11eb-973e-ed3e8a1afebd.jpg">
+
 
 
