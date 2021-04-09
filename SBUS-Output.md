@@ -1,4 +1,4 @@
-## SBUS Output + Setup on a Radio Master TX16S
+## SBUS Output + Setup on a Radio Master TX16S + Taranis
 
 Support for SBUS output is now supported on the Remote Board, see Option 3 for wiring. Main/Head board in alpha test, see [issue #27](https://github.com/dlktdr/HeadTracker/issues/27) for a test firmware.
 
@@ -20,11 +20,20 @@ I flashed it to my Arduino Nano 33 BLE Sense. Enabled tilt, roll, pan as channel
 * In MODEL -> MODEL SETUP -> Trainer, set Mode to Master/Serial.
 * By going into (long roller press) Monitors -> Channels Monitor 9 to 16 and flipping Switch C up, I can nicely see channel 9, 10 and 11 match the head tracker = Arduino Nano 33 BLE Sense orientation.
 
-### Connection Diagram
+### Connection Diagram for Radio Master TX16S
 
 <img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookupRMTX16S.png"  width="800"><br><br>
 
 
+## Connections for Taranis x9D, Same setup as above
 
+Thanks to [SilentZen](https://github.com/SilentZen) for this.
+
+Pins,
+* 1 (Ground)
+* 2 (VMAIN)
+* 4 (UART_R-SBUS_INPUT)
+
+<img src="https://user-images.githubusercontent.com/16260816/113579100-b9c65b80-961b-11eb-973e-ed3e8a1afebd.jpg">
 
 
