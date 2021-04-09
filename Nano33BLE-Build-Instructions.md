@@ -13,6 +13,7 @@
   * FRSky Para Trainer (Option 1) - No additional items required 
   * PPM/Trainer output cable (Option 2) - You will need a [3.5mm Mono Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) OR [make one](https://www.digikey.ca/en/products/detail/schurter-inc/4832-1220/2646629) which will be soldered to two pins of the NanoBLE. Check the manual of your radio to verify the right connector and pin-out. A stereo cable should also work for most radios. The middle will not be used.
   * Using another Arduino Nano 33 BLE(non-Sense) as a PPM wireless link (Option 3) - See https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Para-Remote-Board
+    * SBUS output support added to the remote board. See [SBUS Output + Radio Master TX16S setup](https://github.com/dlktdr/HeadTracker/wiki/SBUS-Output) for details
 
 #### Please visit the forum at [RC Groups](https://www.rcgroups.com/forums/showthread.php?3822641-FPV-Head-Tracker-Single-board-wireless-easy) for discussion
 #### If you have an issue with the GUI or the board please look at the known issues below. If that doesn't help add it here on github, not the forum. It's easier to keep track of here. Other questions feel free to ask on the forum.
@@ -70,7 +71,7 @@ This is the most important step without a good magnetic calibration your going t
 
 If your curious what calibration data was recorded you can see it in the Diagnostics Window. (mag*off, gyr*off, soo*)
 
-**NOTE:** THE Nano33BLE doesn't have a EEPROM on the board so if you reflash the program you will lose this calibration data. After you have your tracker setup please remember to save the config file to your computer as well as Save to NVM. If you do reflash just connect then open your saved settings to restore.
+**NOTE:** THE Nano33BLE doesn't have a EEPROM on the board so if you re-flash the program you will lose this calibration data. After you have your tracker setup please remember to save the config file to your computer as well as Save to NVM. If you do re-flash just connect then open your saved settings to restore.
 
 ## Usage
 * After your calibrated you should see the tracker responding to your motion input. 
@@ -107,6 +108,6 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * If your still having a problem please check the [Current and Old Issues](https://github.com/dlktdr/HeadTracker/issues?q=is%3Aissue) in github. If not create a new issue and I will do my best to help out.
 
 ## Compiling Code
-If you want to tackle modifying the code I used VS Code & Platform IO to write this. It should work equally well in Arduino's IDE if that's your preference. Rename Nano33BLE.cpp to Nano33BLE.ino. It will complain about the startup folder, allow it to move it. You need to the ArduinoBLE 1.2.0, ArduinoJSON 6.15.2, SensorFusion 1.03, Arduino_APSD9660 1.03 libraries installed.
+If you want to tackle modifying the code I used VS Code & Platform IO to write this. It should work equally well in Arduino's IDE if that's your preference. Rename Nano33BLE.cpp to Nano33BLE.ino. It will complain about the start-up folder, allow it to move it. You need to the ArduinoBLE 1.2.0, ArduinoJSON 6.15.2, Arduino_APSD9660 1.03 libraries installed.
 
 You will need to patch the Arduino BLE library or you will get an error "BLEAutoSubscribe' was not declared in this scope". Download the modified source from [](https://github.com/dlktdr/ArduinoBLE) and replace your local copy.
