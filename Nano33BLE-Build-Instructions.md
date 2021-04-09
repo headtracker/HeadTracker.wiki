@@ -16,7 +16,7 @@
     * SBUS output support added to the remote board. See [SBUS Output + Radio Master TX16S setup](https://github.com/dlktdr/HeadTracker/wiki/SBUS-Output) for details
 
 #### Please visit the forum at [RC Groups](https://www.rcgroups.com/forums/showthread.php?3822641-FPV-Head-Tracker-Single-board-wireless-easy) for discussion
-#### If you have an issue with the GUI or the board please look at the known issues below. If that doesn't help add it here on github, not the forum. It's easier to keep track of here. Other questions feel free to ask on the forum.
+#### If you have an issue with the GUI or the board please look at the [known issues](#known-issues) below. If that doesn't help add it here on github, not the forum. It's easier to keep track of here. Other questions feel free to ask on the forum.
 
 ### Check out the build video by [Painless 360](https://youtu.be/Q9Av10UxBEI)
 
