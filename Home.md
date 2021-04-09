@@ -4,7 +4,7 @@ If you want to remote control a camera you are going to need a few things.
 * Sensor board which will mount to your headset
   * [Arduino BLE 33 Sense](https://store.arduino.cc/usa/nano-33-ble-sense) (Can use proximity to reset center with this one, e.g. No Button)
   * [Arduino BLE 33](https://store.arduino.cc/usa/nano-33-ble)
-  * [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) and a [BNO055](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=BNO055&_sacat=0)
+  * [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) and a [BNO055](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=BNO055&_sacat=0) - **No Longer Supported**
 * Camera gimbal with input support or a basic Tilt/Roll/Pan mount. Lots of choices here.
   * HakRC Storm32 (This was my first one)
   * 3D Printed with servos
@@ -19,12 +19,12 @@ If you want to remote control a camera you are going to need a few things.
 
 You can sense the orientation of your FPV headset by using an IMU (Inertial Measurement Unit) which is a chip that can sense which way it's pointing relative to the earth. There are many such IC's available on the market today. 
 
-This software supports the three boards listed above. I would suggest the Nano 33 BLE. I don't intend to support the BNO other than bug fixes.
-
 The Arduino Nano 33 BLE or BLE Sense is an all in one solution, it has an IMU and sensors so you don't need to solder on extra switches. If want a physical switch or intend to hide the Nano 33ble behind covers than purchase the basic Nano33BLE and solder a switch to save a bit of money.
 
+The BNO055 is no longer being developed. Please use GUI 0.72 if you have this setup.
+
 ### [Nano33BLE Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Build-Instructions) ** Recommended
-### [BNO 055 Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/BNO055-Build-Instructions) ** No longer supported, bug fix only
+### [BNO 055 Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/BNO055-Build-Instructions) ** No longer supported
 
 ## 2 - Camera Gimbal
 
