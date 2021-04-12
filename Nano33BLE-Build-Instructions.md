@@ -4,7 +4,7 @@
 # Building a Head Tracker with an Arduino Nano 33 BLE
 
 ## Required items
-* [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with proximity sensor)
+* [Arduino Nano 33 BLE](https://store.arduino.cc/usa/nano-33-ble) (Or [Sense](https://store.arduino.cc/usa/nano-33-ble-sense) if you want reset with proximity sensor) [**See here for the difference**](https://github.com/dlktdr/HeadTracker/wiki/Board-Variants-BLE-vs-BLE-Sense)
 * A way to power the board.
   * You can supply between 5 and 20 volts to the board. Wire the positive(+) to the Vin pin and negative(-) to a GND Pin. If your using a LiPo battery source, do not exceed 4s.
   * If your headset has a powered USB port using a Micro-Micro USB cable between the two is the easy.
