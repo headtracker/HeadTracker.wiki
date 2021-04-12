@@ -3,7 +3,8 @@ If you want to remote control a camera you are going to need a few things.
 
 * Sensor board which will mount to your headset
   * [Arduino BLE 33 Sense](https://store.arduino.cc/usa/nano-33-ble-sense) (Can use proximity to reset center with this one, e.g. No Button)
-  * [Arduino BLE 33](https://store.arduino.cc/usa/nano-33-ble)
+  * [Arduino BLE 33](https://store.arduino.cc/usa/nano-33-ble) 
+    * [**See here for the difference**](https://github.com/dlktdr/HeadTracker/wiki/Board-Variants-BLE-vs-BLE-Sense)
   * [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) and a [BNO055](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=BNO055&_sacat=0) - **No Longer Supported**
 * Camera gimbal with input support or a basic Tilt/Roll/Pan mount. Lots of choices here.
   * HakRC Storm32 (This was my first one)
