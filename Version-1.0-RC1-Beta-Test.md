@@ -28,6 +28,17 @@ Below is the order on how the channels are built. If you set multiple outputs to
 1. Output to SBUS
 1. Output PWM channels
 
+# What's New
+ * Channel viewer in GUI
+ * More automated Firmware uploader
+ * Board orientation now has completely customizable angles
+ * SBUS support is now hardware based and fast
+ * 4x PWM outputs available on A0-A3
+ * 2x Analog inputs are available on A6,A7
+ * Firmware combined, giving more freedom to remote Option 3 board
+ * Some auxiliary functions available
+ * Improved real-time data sending, reducing CPU load
+
 # Download
 
 ** Will post tomorrow if the Bluetooth link stays connected overnight **
