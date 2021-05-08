@@ -16,14 +16,17 @@ I flashed it to my Arduino Nano 33 BLE Sense. Enabled tilt, roll, pan as channel
 
 ### Settings in OpenTX
 * SYSTEM -> HARDWARE -> Serial port (TTL) set to SBUS Trainer.
-* In MODEL -> SPECIAL FUNCTIONS, configured SF1 to SC up as Trainer Chans and enabled it.
 * In MODEL -> MODEL SETUP -> Trainer, set Mode to Master/Serial.
-* By going into (long roller press) Monitors -> Channels Monitor 9 to 16 and flipping Switch C up, I can nicely see channel 9, 10 and 11 match the head tracker = Arduino Nano 33 BLE Sense orientation.
+
+### Verification of all trainer channels at once
+You can verify all the trainer channels at once by going into,
+* In MODEL -> SPECIAL FUNCTIONS, configure SF1 to SC up as Trainer Chans and enabled it (square box on right)
+* Go into (long roller press) Monitors -> Channels Monitor. Flipping Switch C up you can see all the trainer inputs easily.
+* You most likely only want to override a few specific channels setting up TR(x) in the mixes is what you want to do permanently.
 
 ### Connection Diagram for Radio Master TX16S
 
 <img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookupRMTX16S.png"  width="800"><br><br>
-
 
 ## Connections for Taranis x9D, Same setup as above
 
