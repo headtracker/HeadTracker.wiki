@@ -42,3 +42,5 @@ Below is the order on how the channels are built. If you set multiple outputs to
 # Download
 
 ** Will post tomorrow if the Bluetooth link stays connected overnight **
+
+Update Mar 5,2021 - Had the boards disconnect again, will have to postpone release a while longer.
