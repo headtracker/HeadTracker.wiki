@@ -9,7 +9,7 @@ Below is a list of changes in V1.0 RC1 to be aware of. You can download the Rele
 * On the board you want to be the remote, connect to it from the GUI. Under the Bluetooth tab choose Bluetooth Receiver. You do not need to worry about calibration on this board as it is simply a receiver and since the Tilt/Roll/Pan outputs are not going to be used leave these channels as off (default).
 * All of the functions available on the Head/Transmitter board are available here now too.
 * I'm still having issues with Bluetooth disconnecting. If it disconnects while your setting up the GUI, save to NVM and reset both the head and remote boards.
-* Remote BT is low pass filtered to correct for any dropped packets or slow updates. Beware of this if your passing information other that Tilt/Roll/Pan from the head board. (Which I do not recommended, use a cable if your doing this, SBUS or PPM)
+* Remote BT is low pass filtered to correct for any dropped packets or slow updates. Beware of this if your passing information other that Tilt/Roll/Pan from the head board. Like a student trainer. (Which I do **not recommended**, use a cable for reliability if your doing this, SBUS or PPM)
 
 ## Order of operations
 Below is the order on how the channels are built. If you set multiple outputs to the same channel only the last one in the list will be output.
