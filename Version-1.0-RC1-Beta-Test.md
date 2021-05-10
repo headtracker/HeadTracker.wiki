@@ -39,9 +39,10 @@ Below is the order on how the channels are built. If you set multiple outputs to
  * Some auxiliary functions available
  * Improved real-time data sending, reducing CPU load
 
-# Download, Beta Test Release Candidate 1
+# Download, Version 1.0 - Release Candidate 1
 
-https://github.com/dlktdr/HeadTracker/raw/master/gui/bin/HeadTrackerGUI_x64%20-%20V1.0%20RC1.zip
+[Download - Head Tracker RC1](https://github.com/dlktdr/HeadTracker/raw/master/gui/bin/HeadTrackerGUI_x64%20-%20V1.0%20RC1.zip)
+**No online firmware available, a copy is included in this zip**
 
-Update May 7,2021 - Had the boards disconnect again, will have to postpone release a while longer.
-Update May 10, 2021 - Here is RC1.. Bluetooth may randomly disconnect. For test purpose only, be sure to have an override switch programmed in case of Bluetooth signal loss.
+  * Update May 7,2021 - Had the boards disconnect again, will have to postpone release a while longer.
+  * Update May 10, 2021 - Here is RC1.. Bluetooth may randomly disconnect. For test purpose only, be sure to have an override switch programmed in case of Bluetooth signal loss.
