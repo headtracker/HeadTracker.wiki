@@ -1,4 +1,4 @@
-Below is a list of changes in V1.0 RC1 to be aware of. You can download the Release from the bottom of this page.
+Below is a list of changes in V1.0 RC1 to be aware of.
 
 # Firmware flashing
  * **Don't** double tap the white reset to put the board into bootloader mode. The GUI detects when the board is plugged in so you can hide this button behind a case.
