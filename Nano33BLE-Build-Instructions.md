@@ -84,6 +84,7 @@ If your curious what calibration data was recorded you can see it in the Diagnos
 * Bluetooth Mode - If you have a FRSky Para Radio you can wirelessly send the trainer data.
   * Choose the Para Mode in the GUI which will enable it.
   * On the FRSky Radio Be sure you have BT trainer mode setup. After go to Master/Bluetooth and click discover. The current address is shown below the Bluetooth mode drop down in the GUI. Be patient after you click the button, it takes a bit for it to find available devices.
+  * If your using a second BLE 33 in the bridge method (Option 3) be sure to turn on blue-tooth here as well.
 * If your not using a feature it's best to leave it disabled
 * Remember to click **Save to NVM** to save it to flash or you will lose these settings on reset.
 * Under file save your settings to the computer, if you need to flash again you can easily restore them.
