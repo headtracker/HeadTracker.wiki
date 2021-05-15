@@ -39,7 +39,7 @@ Below is the order on how the channels are built. If you set multiple outputs to
  * Some auxiliary functions available
  * Improved real-time data sending, reducing CPU load
 
-# Download, Version 1.0 - Release Candidate 1
+# Download, Version 1.01 - Release Candidate 1
 
 [Download - Head Tracker RC1](https://github.com/dlktdr/HeadTracker/raw/master/gui/bin/HeadTrackerGUI_x64%20-%20V1.01%20RC1.zip)
 **No online firmware available, a copy is included in this zip**
