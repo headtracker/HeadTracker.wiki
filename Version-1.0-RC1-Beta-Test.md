@@ -41,7 +41,7 @@ Below is the order on how the channels are built. If you set multiple outputs to
 
 # Download, Version 1.0 - Release Candidate 1
 
-[Download - Head Tracker RC1](https://github.com/dlktdr/HeadTracker/raw/master/gui/bin/HeadTrackerGUI_x64%20-%20V1.0%20RC1.zip)
+[Download - Head Tracker RC1](https://github.com/dlktdr/HeadTracker/raw/master/gui/bin/HeadTrackerGUI_x64%20-%20V1.01%20RC1.zip)
 **No online firmware available, a copy is included in this zip**
 
   * Update May 7,2021 - Had the boards disconnect again, will have to postpone release a while longer.
