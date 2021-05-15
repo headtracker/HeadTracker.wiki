@@ -46,3 +46,4 @@ Below is the order on how the channels are built. If you set multiple outputs to
 
   * Update May 7,2021 - Had the boards disconnect again, will have to postpone release a while longer.
   * Update May 10, 2021 - Here is RC1.. Bluetooth may randomly disconnect. For test purpose only, be sure to have an override switch programmed in case of Bluetooth signal loss.
+  * May 15, 2021 - Fix Z Accel output issue. Re-download to get firmware
