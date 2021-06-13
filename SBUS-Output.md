@@ -7,16 +7,17 @@ You can connect your HeadTracker based on Arduino Nano 33 BLE / BLE Sense to TX1
 ### Connections (AUX1 or AUX2)
 * GND to GND
 * VIN to 5V pin, and
-* TX of Nano P1.03 (=non-inverted SBUS output) to RX of TX16S.
-* TX16S TX remains unconnected. The Arduino Nano 33 BLE / BLE Sense gets powered via RadioMaster TX16S AUX port, no extra power is required.
+* TX of Nano P1.03 (=non-inverted SBUS output) to RX of TX16S
+
+TX16S AUX TX remains unconnected. The Arduino Nano 33 BLE / BLE Sense gets powered via RadioMaster TX16S AUX port, no extra power is required.
 
 ### Settings in OpenTX/EdgeTX
-* SYSTEM -> HARDWARE -> Serial port (TTL) set to SBUS Trainer.
-* In MODEL -> MODEL SETUP -> Trainer, set Mode to Master/Serial.
+* set SYSTEM -> HARDWARE -> Serial port (TTL) to SBUS Trainer
+* In MODEL -> MODEL SETUP -> Trainer, set Mode to Master/Serial
 
 ### Verification of all trainer channels at once
-You can verify all the trainer channels at once by going into,
-* In MODEL -> SPECIAL FUNCTIONS, configure SF1 to SC up as Trainer Chans and enable it (square box on the right)
+You can verify all the trainer channels at once by:
+* In MODEL -> SPECIAL FUNCTIONS, configure arbitrary SF to activate on a switch (for example _SC up_), as function, choose _Trainer_ and as value _Chans_. Be sure to enable it (tick the box)
 * Go into (long roller press) Monitors -> Channels Monitor. Flipping Switch C up, you can see all the trainer inputs easily.
 * You most likely only want to override a few specific channels. For your permanent setup choose TR(x) in mixes page on the specific channels you want.
 
