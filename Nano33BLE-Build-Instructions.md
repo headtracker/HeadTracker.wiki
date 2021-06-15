@@ -15,7 +15,7 @@
   * Using another Arduino Nano 33 BLE as a wireless link (Option 3) - See https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Para-Remote-Board
   * SBUS output available and recommended if your radio supports it - See [SBUS Output + Radio Master TX16S setup](https://github.com/dlktdr/HeadTracker/wiki/SBUS-Output) for details
 
-#### For support please try Discord Chat [Discord Chat](https://discord.gg/ux5hEaNSPQ)
+#### For support please try [Discord Chat](https://discord.gg/ux5hEaNSPQ)
 #### Please visit the forum at [RC Groups](https://www.rcgroups.com/forums/showthread.php?3822641-FPV-Head-Tracker-Single-board-wireless-easy) 
 #### If you have an issue with the GUI or the board please look at the [known issues](#known-issues) below. If that doesn't help **add it here on Github, not the forum**. It's easier to keep track of here. Other questions feel free ask on Discord Char or RC forums.
 
