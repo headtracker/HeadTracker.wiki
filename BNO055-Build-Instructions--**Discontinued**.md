@@ -1,4 +1,4 @@
-### I've decided to stop support on this build. I will continue to support bug fixes as they come up. Users of this build please stay on GUI 0.72. If someone out there want's to assist in continued development I will gladly give a hand where needed.
+## I've decided to stop support on this build. I will continue to support bug fixes as they come up. Users of this build please stay on GUI 0.72. If someone out there want's to assist in continued development I will gladly give a hand where needed.
 
 ## Whats needed to Build tracker with a Arduino Nano with a BNO055 sensor
 
