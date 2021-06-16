@@ -24,8 +24,8 @@ The Arduino Nano 33 BLE or BLE Sense is an all in one solution, it has an IMU an
 
 The BNO055 is no longer being developed. Please use GUI 0.72 if you have this setup.
 
-### [Nano33BLE Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Build-Instructions) ** Recommended
-### [BNO 055 Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/BNO055-Build-Instructions) ** No longer supported
+## [Nano33BLE Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Build-Instructions) ** Recommended
+#### [BNO 055 Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/BNO055-Build-Instructions) ** No longer supported
 
 ## 2 - Camera Gimbal
 
