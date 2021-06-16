@@ -1,5 +1,7 @@
 # SBUS setup on a RadioMaster TX16S and on a Taranis
 
+As of v2, HeadTracker supports SBUS output by default on pin P1.03. It is activated always, thus there is no GUI checkbox to activate it. In case you need an inverted SBUS signal, attach to pin P1.10 instead.
+
 ## Setup on RadioMaster TX16S
 
 You can connect your HeadTracker based on Arduino Nano 33 BLE / BLE Sense to TX16S AUX1 or AUX2 port as follows:
@@ -11,19 +13,36 @@ You can connect your HeadTracker based on Arduino Nano 33 BLE / BLE Sense to TX1
 
 TX16S AUX TX remains unconnected. The Arduino Nano 33 BLE / BLE Sense gets powered via RadioMaster TX16S AUX port, no extra power is required.
 
-### Settings in OpenTX/EdgeTX
+<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookupRMTX16S.png"  width="800"><br><br>
+
+### Settings in OpenTX
 * set SYSTEM -> HARDWARE -> Serial port (TTL) to SBUS Trainer
+
+[[media/sbus/sbus_opentx_step1.png]]
+
+Please note that OpenTX (up to v2.3.12) erroneously lists TTL for serial ports - TX16S uses 3.3V logic levels!
+
 * In MODEL -> MODEL SETUP -> Trainer, set Mode to Master/Serial
 
-### Verification of all trainer channels at once
-You can verify all the trainer channels at once by:
-* In MODEL -> SPECIAL FUNCTIONS, configure arbitrary SF to activate on a switch (for example _SC up_), as function, choose _Trainer_ and as value _Chans_. Be sure to enable it (tick the box)
-* Go into (long roller press) Monitors -> Channels Monitor. Flipping Switch C up, you can see all the trainer inputs easily.
+[[media/sbus/sbus_opentx_step2.png]]
+
+* You can assign a switch to enable/disable input from HeadTracker. For this, lets create a special function for `Trainer` `Chans` and enable it (the rightmost checkbox). The following example uses switch C position up for HeadTracker activation:
+
+[[media/sbus/sbus_opentx_step3.png]]
+
+#### Verifying the operation
+
+* To verify that all works as expected, select from main menu (long roller press) Monitors:
+
+[[media/sbus/sbus_opentx_step4.png]]
+
+* Check the channel values in Channels Monitor. Flipping switch C up, should show the HeadTracer channels in the upper bars of each channel:
+
+[[media/sbus/sbus_opentx_step5.png]]
+
+With SBUS, you can transmit up to 16 channels to your radio.
+
 * You most likely only want to override a few specific channels. For your permanent setup choose TR(x) in mixes page on the specific channels you want.
-
-### Connection Diagram for Radio Master TX16S
-
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookupRMTX16S.png"  width="800"><br><br>
 
 ## Connections for Taranis x9D, Same setup as above
 
