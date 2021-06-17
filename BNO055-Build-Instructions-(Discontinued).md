@@ -9,7 +9,7 @@
 1. 3.5mm mono stereo cable
 1. Small Push Button Switch, for resetting zero
 
-![alt text](https://github.com/dlktdr/HeadTracker/blob/master/docs/BNO055.jpg?raw=true)
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/hookupoptions/BNO055.jpg">
 
 ## Assembly
 1. With the Nano you will get some pin headers. Cut one of these so you have two pins. Solder it into A4(SDA)+A5(SCL), this is the I2C communication pins.
@@ -22,7 +22,7 @@
 1. Cut off one end of your mono 3.5mm cable and strip off the insulation at the end. The outer copper braid connects to a gnd pin. The Center wire connects to D9. This is the cable you will plug into your transmitter to transmit your head orientation
 1. Connect the push switch from D11 to GND. This will be used to reset zero when your head is level. I bent one of the pins on the switch and put it into GND, then used a wire to D11 on the other side. 
 
-![alt text](https://github.com/dlktdr/HeadTracker/blob/master/docs/Hookup.png?raw=true)
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/hookupoptions/BNO055_Hookup.png">
 
 ## Programming
 1. Download the 0.72 release from https://github.com/dlktdr/HeadTracker and extract the zip file to a folder on your computer.
