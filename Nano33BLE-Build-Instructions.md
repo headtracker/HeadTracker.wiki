@@ -8,7 +8,8 @@
 * A way to power the board.
   * You can supply between 5 and 20 volts to the board. Wire the positive(+) to the Vin pin and negative(-) to a GND Pin. If your using a LiPo battery source, do not exceed 4s.
   * If your headset has a powered USB port using a Micro-Micro USB cable between the two is the easy.
-* A [push button](https://www.amazon.com/s?k=momentary+mini+switch&crid=2R6KXTK8A1LQD&sprefix=momentary+mini%2Caps%2C212&ref=nb_sb_ss_ts-a-p_1_14) switch. This allows you to align the camera with the way you are facing. With the BLE Sense board you can reset by putting you hand close to the board and this isn't required.
+* A [push button](https://www.amazon.com/s?k=momentary+mini+switch&crid=2R6KXTK8A1LQD&sprefix=momentary+mini%2Caps%2C212&ref=nb_sb_ss_ts-a-p_1_14) switch. This allows you to align the camera with the way you are facing. 
+  * With the BLE Sense board you can reset by putting you hand close to the board and this isn't required.
 * A way of getting the data into your radio
   * FRSky Para Trainer (Option 1) - No additional items required 
   * PPM/Trainer output cable (Option 2) - You will need a [3.5mm Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) OR [make one](https://www.digikey.ca/en/products/detail/schurter-inc/4832-1220/2646629) which will be soldered to two pins of the NanoBLE. Check the manual of your radio to verify the right connector and pin-out. A stereo cable should also work for most radios. The middle will not be used.
@@ -17,11 +18,11 @@
 
 #### For support please try [Discord Chat](https://discord.gg/ux5hEaNSPQ)
 #### Please visit the forum at [RC Groups](https://www.rcgroups.com/forums/showthread.php?3822641-FPV-Head-Tracker-Single-board-wireless-easy) 
-#### If you have an issue with the GUI or the board please look at the [known issues](#known-issues) below. If that doesn't help **add it here on Github, not the forum**. It's easier to keep track of here. Other questions feel free ask on Discord Char or RC forums.
+#### If you have an issue with the GUI or the board please look at the [known issues](#known-issues) below. If that doesn't help **add it here on Github, not the forum**. It's easier to keep track of here. Other questions feel free ask on Discord Chat or RC forums.
 
 ### Check out the build video by [Painless 360](https://youtu.be/Q9Av10UxBEI)
 
-Much thanks to Yuri for the BLE Para work + Madgwick initial orientation fix. Check out his project here https://github.com/ysoldak/HeadTracker. Thank you to Dennis from the other build, and everyone else that has contributed that got me into this.
+Much thanks to Yuri for the BLE Para work + Madgwick initial orientation fix. Check out his project here https://github.com/ysoldak/HeadTracker. Thank you to Dennis + More from the other build, and everyone else that has contributed that got me into this.
 
 ## Options
 There are three possible ways to hookup this head tracker.<br><br>
