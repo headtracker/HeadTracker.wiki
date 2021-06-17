@@ -5,43 +5,15 @@ If you want to remote control a camera you are going to need a few things.
   * [Arduino BLE 33 Sense](https://store.arduino.cc/usa/nano-33-ble-sense) (Can use proximity to reset center with this one, e.g. No Button)
   * [Arduino BLE 33](https://store.arduino.cc/usa/nano-33-ble) 
     * [**See here for the difference**](https://github.com/dlktdr/HeadTracker/wiki/Board-Variants-BLE-vs-BLE-Sense)
-  * [Arduino Nano](https://store.arduino.cc/usa/arduino-nano) and a [BNO055](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=BNO055&_sacat=0) - **No Longer Supported**
-* Camera gimbal with input support or a basic Tilt/Roll/Pan mount. Lots of choices here.
-  * HakRC Storm32 (This was my first one)
+* Camera mount, either 3D printed with servos or a Camera Gimbal. Lots of choices here.
   * 3D Printed with servos
     * https://www.thingiverse.com/thing:1246142
     * https://www.thingiverse.com/thing:3138478
+    * Check Ebay. There are some ready made ones for cheap.
+  * HakRC Storm32
 * FPV Headset and Camera
-* A RC Transmitter with at least 3 free channels for Tilt / Roll and Pan Outputs and Supports Either,
-  * PPM/Trainer input. You will need a 3.5mm **mono** (stereo will usually work too) audio cable or whatever your connector your transmitter uses. Please refer to your manual.
+* A RC Radio with at some free channels for the Tilt / Roll and Pan Outputs and Supports Either,
+  * PPM or SBUS Trainer input. PPM trainer is very common. You will need a 3.5mm audio cable or whatever your connector your radio uses. Please refer to your manual.
   * [FRSky Para Wireless Trainer System](https://www.frsky-rc.com/how-to-use-para-wireless-trainer-system/)
 
-## 1 - Choosing a board 
-
-You can sense the orientation of your FPV headset by using an IMU (Inertial Measurement Unit) which is a chip that can sense which way it's pointing relative to the earth. There are many such IC's available on the market today. 
-
-The Arduino Nano 33 BLE or BLE Sense is an all in one solution, it has an IMU and sensors so you don't need to solder on extra switches. If want a physical switch or intend to hide the Nano 33ble behind covers than purchase the basic Nano33BLE and solder a switch to save a bit of money.
-
-The BNO055 is no longer being developed. Please use GUI 0.72 if you have this setup.
-
-## [Nano33BLE Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Build-Instructions) ** Recommended
-#### [BNO 055 Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/BNO055-Build-Instructions) ** No longer supported
-
-## 2 - Camera Gimbal
-
-There are lot of choices here from purchasing one to 3D printing your own. I used a HaackRC storm32 controller on my first one but you can choose whatever you want. It needs to support some kind of input from the RC receiver or in my case through a serial link from the flight controller.
-
-A 3d printed one and three servo's is a great cheap way to get started.
-
-## 3 - FPV Headset and Camera
-
-Once you have assembled the tracker you need to mount it to your headset. I used a bit of hot glue and stuck it to the top of mine or velcro or check out the 3D printed cases in the Wiki.
-Once you have your board mounted to your headset you have to zero it out so your camera and the way your facing line up. There are two ways to do this. 
-1. With a physical switch soldered to two pins
-1. With the onboard sensor that can detect gestures (Only on the BLE Sense Board)
-
-## 4 - RC Transmitter
-
-Your remote will need to accept a trainer input. Most radios do this with a 3.5mm audio cable.
-
-FRSky Para Remotes require no wires
+# Here is the [Build Instructions](https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Build-Instructions)
