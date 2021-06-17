@@ -13,7 +13,7 @@
 * A way of getting the data into your radio
   * FRSky Para Trainer (Option 1) - No additional items required 
   * PPM/Trainer output cable (Option 2) - You will need a [3.5mm Audio cable](https://www.amazon.com/Hosa-CMM-305-Same-Interconnect-Cable/dp/B001O5J47U/ref=sr_1_3?crid=29IGP0B8D7C13&dchild=1&keywords=3.5mm+mono+cable&qid=1612036746&sprefix=3.5mm+mono%2Caps%2C224&sr=8-3) OR [make one](https://www.digikey.ca/en/products/detail/schurter-inc/4832-1220/2646629) which will be soldered to two pins of the NanoBLE. Check the manual of your radio to verify the right connector and pin-out. A stereo cable should also work for most radios. The middle will not be used.
-  * Using another Arduino Nano 33 BLE as a wireless link (Option 3) - See https://github.com/dlktdr/HeadTracker/wiki/Nano33BLE-Para-Remote-Board
+  * Using another Arduino Nano 33 BLE as a wireless link (Option 3)
   * SBUS output available and recommended if your radio supports it - See [SBUS Output + Radio Master TX16S setup](https://github.com/dlktdr/HeadTracker/wiki/SBUS-Output) for details
 
 #### For support please try [Discord Chat](https://discord.gg/ux5hEaNSPQ)
