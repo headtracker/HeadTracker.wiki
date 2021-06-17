@@ -12,7 +12,7 @@ If you want to remote control a camera you are going to need a few things.
     * Check Ebay. There are some ready made ones for cheap.
   * HakRC Storm32
 * FPV Headset and Camera
-* A RC Radio with at some free channels for the Tilt / Roll and Pan Outputs and Supports Either,
+* A RC Radio with free channels for the Tilt / Roll and Pan Outputs and Supports Either,
   * PPM or SBUS Trainer input. PPM trainer is very common. You will need a 3.5mm audio cable or whatever your connector your radio uses. Please refer to your manual.
   * [FRSky Para Wireless Trainer System](https://www.frsky-rc.com/how-to-use-para-wireless-trainer-system/)
 
