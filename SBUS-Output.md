@@ -18,7 +18,7 @@ TX16S AUX TX remains unconnected. The Arduino Nano 33 BLE / BLE Sense gets power
 ### Settings in EdgeTX/OpenTX
 * set SYSTEM -> HARDWARE -> Serial port to SBUS Trainer (left image shows EdgeTX, right image OpenTX):
 
-<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_edgetx_step1.png" width="450"> <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_opentx_step1.png" width="450">
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_edgetx_step1.png" width="400"> <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_opentx_step1.png" width="400">
 
 Please note that OpenTX (up to v2.3.12) erroneously lists TTL for serial ports - TX16S uses 3.3V logic levels!
 
