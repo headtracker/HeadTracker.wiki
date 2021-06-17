@@ -70,8 +70,7 @@ Click the calibrate button after your connected. This will start the wizard.
 
 This is the most important step without a good magnetic calibration your going to get drift/instability in the pan axis. **Be sure to do this as far away from magnetic sources (computers, speakers, power cables, etc... as your USB cable length will allow.**
 
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/ScreenCapture1009.png"  width="300">
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/ScreenCapture1010.png"  width="300">
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/gui/ScreenCapture1009.png" width="300"> <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/gui/ScreenCapture1010.png" width="300">
 
 If your curious what calibration data was recorded you can see it in the Diagnostics Window. (mag*off, gyr*off, soo*)
 
