@@ -26,9 +26,9 @@ Much thanks to Yuri for the BLE Para work + Madgwick initial orientation fix. Ch
 
 ## Options
 There are three possible ways to hookup this head tracker.<br><br>
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png"  width="800"><br><br>
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup2.png"  width="800"><br><br>
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup3.png"  width="800">
+[<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png"  width="800">](https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup1.png)<br><br>
+[<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup2.png"  width="800">](https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup2.png)<br><br>
+[<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup3.png"  width="800">](https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookup3.png)
 
 ## Assembly
 1. Connect your method of powering the board. If your powering via battery be sure to use +Vin and gnd with a battery between 5-20Volts. That is 2-4s if your using a lipo.
