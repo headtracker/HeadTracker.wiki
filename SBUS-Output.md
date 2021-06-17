@@ -24,11 +24,11 @@ Please note that OpenTX (up to v2.3.12) erroneously lists TTL for serial ports -
 
 * In MODEL -> MODEL SETUP -> Trainer, set Mode to Master/Serial
 
-[[media/sbus/sbus_edgetx_step2.png]] [[media/sbus/sbus_opentx_step2.png]]
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_edgetx_step2.png" width="400"> <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_opentx_step2.png" width="400">
 
 * For testing purposes, the next example enables all 16 SBUS channels from HeadTracker. Lets create for this under MODEL -> SPECIAL FUNCTIONS a special function `Trainer` with value `Chans` and lets enable it (tick the checkbox). The following example uses switch C position up for overriding all 16 SBUS channels with data from HeadTracker:
 
-[[media/sbus/sbus_edgetx_step3.png]] [[media/sbus/sbus_opentx_step3.png]]
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_edgetx_step3.png" width="400"> <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_opentx_step3.png" width="400">
 
 In a permanent setup, you most likely only want to override a few specific channels from HeadTracker - for this, skip the special function and choose TR(x) in mixes page on the specific channels you want to include, instead.
 
@@ -36,11 +36,11 @@ In a permanent setup, you most likely only want to override a few specific chann
 
 * To verify that all works as expected, select from main menu (long roller press) Channel Monitor (EdgeTX) or Monitors (OpenTX):
 
-[[media/sbus/sbus_edgetx_step4.png]] [[media/sbus/sbus_opentx_step4.png]]
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_edgetx_step4.png" width="400"> <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_opentx_step4.png" width="400">
 
 * Check the channel values in the channel monitor. Flipping switch C up, should show the HeadTracker channels in the upper bars of each channel (the examples here show a signal for only the first 3 channels):
 
-[[media/sbus/sbus_edgetx_step5.png]] [[media/sbus/sbus_opentx_step5.png]]
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_edgetx_step5.png" width="400"> <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/sbus/sbus_opentx_step5.png" width="400">
 
 ## Connections for Taranis x9D, Same setup as above
 
