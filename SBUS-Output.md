@@ -13,7 +13,7 @@ You can connect your HeadTracker based on Arduino Nano 33 BLE / BLE Sense to TX1
 
 TX16S AUX TX remains unconnected. The Arduino Nano 33 BLE / BLE Sense gets powered via RadioMaster TX16S AUX port, no extra power is required.
 
-<img src="https://github.com/dlktdr/HeadTracker/raw/master/docs/BLEHookupRMTX16S.png" width="800"><br><br>
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/hookupoptions/BLEHookupRMTX16S.png" width="800"><br><br>
 
 ### Settings in EdgeTX/OpenTX
 * set SYSTEM -> HARDWARE -> Serial port to SBUS Trainer (left image shows EdgeTX, right image OpenTX):
