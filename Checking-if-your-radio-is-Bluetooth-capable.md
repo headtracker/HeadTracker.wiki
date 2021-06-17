@@ -8,4 +8,4 @@ You can check if your Radio has Bluetooth using your cell phone.
 
 I have included a photo of the steps in BLE scanner app.
 
-![](https://github.com/dlktdr/HeadTracker/raw/master/docs/ParaCheck.png)
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/checks/ParaCheck.png">
