@@ -30,7 +30,6 @@ I picked surface mount capacitors above so that you can solder them directly ont
 
 
 ### Schematic
-<br><br><br>
 <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/analog/AnalogInputLinReg.png">
 <br><br>
 
