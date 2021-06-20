@@ -24,7 +24,7 @@ Additional Parts required
 * [2.2uF Capacitor](https://www.digikey.ca/en/products/detail/samsung-electro-mechanics/CL31B225KBHVPNE/5961219) > 20V Rated
 * [1uF Capacitor](https://www.digikey.ca/en/products/detail/samsung-electro-mechanics/CL31F105ZBFNNNE/3886862) > 3.3V Rated
 
-I picked surface mount capacitors above so that you can solder them directly onto the 3V linear regulator, making a clean setup. Another trick is you can solder the VOUT pin onto the 5V Pad of the BLE, normally this pad isn't connected to anything so you can use it as a mount and no extra wires are dangling around. (**DO NOT** solder the SJ1 pad on the bottom of the board if you do this)
+I picked larger surface mount capacitors above so that you can solder them directly onto the 3.3V linear regulator, making a clean setup. Another trick is you can solder the VOUT pin onto the 5V Pad of the BLE. Normally this pad isn't connected to anything so you can use it as a mount and no extra wires are dangling around. (**DO NOT** solder the SJ1 pad on the bottom of the board if you do this)
 
 ### Photo
 
