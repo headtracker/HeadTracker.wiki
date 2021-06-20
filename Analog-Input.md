@@ -26,12 +26,12 @@ Additional Parts required
 
 I picked larger surface mount capacitors above so that you can solder them directly onto the 3.3V linear regulator, making a clean setup. Another trick is you can solder the VOUT pin onto the 5V Pad of the BLE. Normally this pad isn't connected to anything so you can use it as a mount and no extra wires are dangling around. (**DO NOT** solder the SJ1 pad on the bottom of the board if you do this)
 
-### Photo
-
-
 ### Schematic
 <img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/analog/AnalogInputLinReg.png">
 <br><br>
+
+### Photo
+<img src="https://raw.githubusercontent.com/wiki/dlktdr/HeadTracker/media/analog/AnalogInputLinRegWiring.png">
 
 ## GUI Settings
 * Analog channel settings are under the Extras Tab in the GUI
