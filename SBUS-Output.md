@@ -1,6 +1,6 @@
 # SBUS setup on a RadioMaster TX16S and on a Taranis
 
-As of v2, HeadTracker supports SBUS output by default on pin P1.03. It is activated always, thus there is no GUI checkbox to activate it. In case you need an inverted SBUS signal, attach to pin P1.10 instead. With SBUS, you can transmit up to 16 channels from HeadTracker to your radio.
+As of v2, HeadTracker supports SBUS output by default on pin P1.03. It is activated always, thus there is no GUI checkbox to activate it. In case you need an inverted SBUS signal, attach to pin P1.10 instead (as of future FW 2.1x, SBUS out will always be via P1.03 and there will be an option in GUI to select if the signal should be output normal or inverted). With SBUS, you can transmit up to 16 channels from HeadTracker to your radio.
 
 ## Setup on RadioMaster TX16S
 
